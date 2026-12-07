@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "home",
+  "name": "Home Designer",
+  "emoji": "🏡",
+  "blurb": "Decorate houses from scratch or take decorating jobs for neighbours.",
+  "map": {
+   "x": 24,
+   "y": 64
+  },
+  "color": "#ffb3cf",
+  "status": "open",
+  "rooms": [
+   {
+    "id": "home_bedroom",
+    "name": "Bedroom",
+    "emoji": "🛏️",
+    "wallpaper": "pink-dots",
+    "floor": "wood-honey",
+    "drawer": [
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 300,
+      "y": 250
+     },
+     {
+      "item": "frame",
+      "x": 600,
+      "y": 220
+     },
+     {
+      "item": "bow_bed",
+      "x": 220,
+      "y": 520
+     },
+     {
+      "item": "vanity",
+      "x": 780,
+      "y": 470
+     },
+     {
+      "item": "lamp",
+      "x": 780,
+      "y": 355
+     },
+     {
+      "item": "rug_heart",
+      "x": 480,
+      "y": 560
+     },
+     {
+      "item": "plush_kitty",
+      "x": 250,
+      "y": 445
+     },
+     {
+      "item": "wardrobe",
+      "x": 920,
+      "y": 470
+     },
+     {
+      "item": "backpack_pink",
+      "x": 600,
+      "y": 560
+     },
+     {
+      "character": "p_lulu",
+      "x": 480,
+      "y": 540
+     }
+    ]
+   },
+   {
+    "id": "home_living",
+    "name": "Lounge",
+    "emoji": "🛋️",
+    "wallpaper": "cream-stripe",
+    "floor": "cream-carpet",
+    "drawer": [
+     "living",
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 220,
+      "y": 250
+     },
+     {
+      "item": "clock",
+      "x": 520,
+      "y": 190
+     },
+     {
+      "item": "tv",
+      "x": 780,
+      "y": 470
+     },
+     {
+      "item": "sofa",
+      "x": 430,
+      "y": 520
+     },
+     {
+      "item": "rug_round",
+      "x": 430,
+      "y": 580
+     },
+     {
+      "item": "floor_lamp",
+      "x": 150,
+      "y": 470
+     },
+     {
+      "item": "plant",
+      "x": 920,
+      "y": 470
+     },
+     {
+      "item": "piano",
+      "x": 620,
+      "y": 470
+     },
+     {
+      "item": "xmas_tree",
+      "x": 90,
+      "y": 590
+     },
+     {
+      "item": "present_xmas",
+      "x": 170,
+      "y": 600
+     },
+     {
+      "item": "fireplace",
+      "x": 870,
+      "y": 600
+     },
+     {
+      "item": "stocking",
+      "x": 870,
+      "y": 330
+     },
+     {
+      "character": "p_momo",
+      "x": 640,
+      "y": 590
+     },
+     {
+      "character": "p_santa",
+      "x": 300,
+      "y": 600
+     },
+     {
+      "character": "p_grumble",
+      "x": 950,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "id": "home_kitchen",
+    "name": "Kitchen",
+    "emoji": "🍳",
+    "wallpaper": "mint-gingham",
+    "floor": "pink-check",
+    "drawer": [
+     "kitchen",
+     "food",
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 240
+     },
+     {
+      "item": "fridge",
+      "x": 120,
+      "y": 470
+     },
+     {
+      "item": "stove",
+      "x": 300,
+      "y": 470
+     },
+     {
+      "item": "sink",
+      "x": 700,
+      "y": 470
+     },
+     {
+      "item": "table",
+      "x": 520,
+      "y": 560
+     },
+     {
+      "item": "chair",
+      "x": 420,
+      "y": 575
+     },
+     {
+      "item": "chair",
+      "x": 620,
+      "y": 575
+     },
+     {
+      "item": "cake",
+      "x": 520,
+      "y": 500
+     },
+     {
+      "item": "tea",
+      "x": 560,
+      "y": 505
+     },
+     {
+      "item": "cupcake",
+      "x": 300,
+      "y": 395
+     },
+     {
+      "character": "p_mama",
+      "x": 820,
+      "y": 560
+     }
+    ]
+   },
+   {
+    "id": "home_nursery",
+    "name": "Nursery",
+    "emoji": "🍼",
+    "wallpaper": "sky-clouds",
+    "floor": "lilac-rug",
+    "drawer": [
+     "nursery",
+     "toys",
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 700,
+      "y": 240
+     },
+     {
+      "item": "mobile",
+      "x": 300,
+      "y": 180
+     },
+     {
+      "item": "cloud_crib",
+      "x": 260,
+      "y": 500
+     },
+     {
+      "item": "highchair",
+      "x": 560,
+      "y": 500
+     },
+     {
+      "item": "changing",
+      "x": 860,
+      "y": 500
+     },
+     {
+      "item": "bottle",
+      "x": 860,
+      "y": 420
+     },
+     {
+      "item": "duck",
+      "x": 480,
+      "y": 580
+     },
+     {
+      "item": "rattle",
+      "x": 620,
+      "y": 590
+     },
+     {
+      "character": "p_bean",
+      "x": 260,
+      "y": 470
+     },
+     {
+      "character": "p_pip",
+      "x": 700,
+      "y": 590
+     }
+    ]
+   },
+   {
+    "id": "home_bath",
+    "name": "Bathroom",
+    "emoji": "🛁",
+    "wallpaper": "lilac-hearts",
+    "floor": "mint-tile",
+    "drawer": [
+     "bath",
+     "beauty",
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "bathtub",
+      "x": 250,
+      "y": 540
+     },
+     {
+      "item": "sink",
+      "x": 600,
+      "y": 470
+     },
+     {
+      "item": "toilet",
+      "x": 850,
+      "y": 480
+     },
+     {
+      "item": "brush",
+      "x": 600,
+      "y": 400
+     },
+     {
+      "item": "dye_ff9ecf",
+      "x": 640,
+      "y": 400
+     },
+     {
+      "item": "duck",
+      "x": 250,
+      "y": 470
+     }
+    ]
+   },
+   {
+    "id": "home_empty",
+    "name": "Empty Apartment",
+    "emoji": "📦",
+    "wallpaper": "cream-stripe",
+    "floor": "wood-honey",
+    "drawer": [
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 240
+     }
+    ],
+    "builder": true
+   },
+   {
+    "id": "home_job",
+    "name": "Job Site",
+    "emoji": "📋",
+    "wallpaper": "cream-stripe",
+    "floor": "wood-honey",
+    "drawer": [
+     "bedroom",
+     "living",
+     "kitchen",
+     "nursery",
+     "bath",
+     "food",
+     "toys",
+     "tech",
+     "wear",
+     "beauty",
+     "lights",
+     "decor",
+     "holiday",
+     "valentine",
+     "easter",
+     "seasons",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 240
+     }
+    ],
+    "builder": true
+   }
+  ]
+ },
+ {
+  "id": "school",
+  "name": "Sunny Bow Elementary",
+  "emoji": "🏫",
+  "blurb": "Kindergarten to 5th grade classrooms plus a bubbly Science Lab.",
+  "map": {
+   "x": 48,
+   "y": 34
+  },
+  "color": "#ffe08a",
+  "status": "open",
+  "rooms": [
+   {
+    "id": "school_k",
+    "name": "Kindergarten",
+    "emoji": "🧸",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "chalkboard",
+      "x": 500,
+      "y": 250
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "alphabet_rug",
+      "x": 480,
+      "y": 560
+     },
+     {
+      "item": "nap_mat",
+      "x": 820,
+      "y": 580
+     },
+     {
+      "item": "abc_blocks",
+      "x": 420,
+      "y": 570
+     },
+     {
+      "item": "cubbies",
+      "x": 900,
+      "y": 470
+     },
+     {
+      "item": "easel",
+      "x": 150,
+      "y": 520
+     },
+     {
+      "item": "crayons",
+      "x": 560,
+      "y": 580
+     },
+     {
+      "character": "p_pip",
+      "x": 600,
+      "y": 570
+     }
+    ]
+   },
+   {
+    "id": "school_1",
+    "name": "1st Grade",
+    "emoji": "✏️",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "chalkboard",
+      "x": 500,
+      "y": 250
+     },
+     {
+      "item": "number_line",
+      "x": 850,
+      "y": 200
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "desk",
+      "x": 330,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 530,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 730,
+      "y": 520
+     },
+     {
+      "item": "reading_tent",
+      "x": 150,
+      "y": 540
+     },
+     {
+      "item": "books",
+      "x": 330,
+      "y": 450
+     },
+     {
+      "item": "school_backpack",
+      "x": 900,
+      "y": 560
+     },
+     {
+      "item": "lunchbox",
+      "x": 530,
+      "y": 450
+     },
+     {
+      "item": "kid_chair",
+      "x": 330,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 530,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 730,
+      "y": 598
+     }
+    ]
+   },
+   {
+    "id": "school_2",
+    "name": "2nd Grade",
+    "emoji": "🌱",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "smartboard",
+      "x": 500,
+      "y": 250
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "desk",
+      "x": 330,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 530,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 730,
+      "y": 520
+     },
+     {
+      "item": "terrarium",
+      "x": 880,
+      "y": 470
+     },
+     {
+      "item": "teacher_desk",
+      "x": 880,
+      "y": 560
+     },
+     {
+      "item": "water_bottle",
+      "x": 330,
+      "y": 450
+     },
+     {
+      "item": "paints",
+      "x": 730,
+      "y": 450
+     },
+     {
+      "item": "kid_chair",
+      "x": 330,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 530,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 730,
+      "y": 598
+     }
+    ]
+   },
+   {
+    "id": "school_3",
+    "name": "3rd Grade",
+    "emoji": "🌍",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "chalkboard",
+      "x": 450,
+      "y": 250
+     },
+     {
+      "item": "times_chart",
+      "x": 800,
+      "y": 200
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "desk",
+      "x": 330,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 530,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 730,
+      "y": 520
+     },
+     {
+      "item": "globe",
+      "x": 880,
+      "y": 480
+     },
+     {
+      "item": "class_hamster",
+      "x": 730,
+      "y": 450
+     },
+     {
+      "item": "school_ipad",
+      "x": 330,
+      "y": 450
+     },
+     {
+      "character": "p_coco",
+      "x": 530,
+      "y": 560
+     },
+     {
+      "item": "kid_chair",
+      "x": 330,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 530,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 730,
+      "y": 598
+     }
+    ]
+   },
+   {
+    "id": "school_4",
+    "name": "4th Grade",
+    "emoji": "🗺️",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "smartboard",
+      "x": 450,
+      "y": 250
+     },
+     {
+      "item": "world_map",
+      "x": 820,
+      "y": 220
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "desk",
+      "x": 330,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 530,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 730,
+      "y": 520
+     },
+     {
+      "item": "laptop_cart",
+      "x": 900,
+      "y": 540
+     },
+     {
+      "item": "school_ipad",
+      "x": 530,
+      "y": 450
+     },
+     {
+      "item": "ruler",
+      "x": 330,
+      "y": 450
+     },
+     {
+      "item": "kid_chair",
+      "x": 330,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 530,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 730,
+      "y": 598
+     }
+    ]
+   },
+   {
+    "id": "school_5",
+    "name": "5th Grade",
+    "emoji": "🪐",
+    "wallpaper": "school-cream",
+    "floor": "school-lino",
+    "drawer": [
+     "grade",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "smartboard",
+      "x": 450,
+      "y": 250
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "desk",
+      "x": 330,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 530,
+      "y": 520
+     },
+     {
+      "item": "desk",
+      "x": 730,
+      "y": 520
+     },
+     {
+      "item": "solar_model",
+      "x": 880,
+      "y": 480
+     },
+     {
+      "item": "robot_kit",
+      "x": 330,
+      "y": 450
+     },
+     {
+      "item": "trophy",
+      "x": 730,
+      "y": 450
+     },
+     {
+      "item": "telescope",
+      "x": 150,
+      "y": 560
+     },
+     {
+      "item": "kid_chair",
+      "x": 330,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 530,
+      "y": 598
+     },
+     {
+      "item": "kid_chair",
+      "x": 730,
+      "y": 598
+     }
+    ]
+   },
+   {
+    "id": "school_lab",
+    "name": "Science Lab",
+    "emoji": "🧪",
+    "wallpaper": "lab-tiles",
+    "floor": "mint-tile",
+    "drawer": [
+     "lab",
+     "classroom",
+     "supplies",
+     "grade",
+     "lab",
+     "food",
+     "wear",
+     "tech",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "smartboard",
+      "x": 500,
+      "y": 240
+     },
+     {
+      "item": "window",
+      "x": 150,
+      "y": 250
+     },
+     {
+      "item": "lab_bench",
+      "x": 300,
+      "y": 560
+     },
+     {
+      "item": "lab_bench",
+      "x": 700,
+      "y": 560
+     },
+     {
+      "item": "beaker_red",
+      "x": 230,
+      "y": 480
+     },
+     {
+      "item": "beaker_yellow",
+      "x": 300,
+      "y": 480
+     },
+     {
+      "item": "beaker_blue",
+      "x": 370,
+      "y": 480
+     },
+     {
+      "item": "beaker_clear",
+      "x": 630,
+      "y": 480
+     },
+     {
+      "item": "microscope",
+      "x": 730,
+      "y": 475
+     },
+     {
+      "item": "volcano",
+      "x": 880,
+      "y": 580
+     },
+     {
+      "item": "goggles",
+      "x": 800,
+      "y": 480
+     },
+     {
+      "item": "labcoat",
+      "x": 900,
+      "y": 450
+     },
+     {
+      "character": "p_hana",
+      "x": 520,
+      "y": 580
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shop",
+  "name": "Kawaii Gift Shop",
+  "emoji": "🎁",
+  "blurb": "Mystery boxes, plushies, candies, phone unboxing and your Daily Gift.",
+  "map": {
+   "x": 76,
+   "y": 56
+  },
+  "color": "#c4a7ff",
+  "status": "open",
+  "rooms": [
+   {
+    "id": "shop_main",
+    "name": "Gift Shop",
+    "emoji": "🎁",
+    "wallpaper": "shop-candy",
+    "floor": "pink-check",
+    "drawer": [
+     "mystery",
+     "shop",
+     "tech",
+     "candy",
+     "toys",
+     "gifts",
+     "food",
+     "wear"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "dispenser",
+      "x": 120,
+      "y": 560
+     },
+     {
+      "item": "shop_shelf",
+      "x": 380,
+      "y": 470
+     },
+     {
+      "item": "shop_shelf",
+      "x": 620,
+      "y": 470
+     },
+     {
+      "item": "mystery_pink",
+      "x": 340,
+      "y": 395
+     },
+     {
+      "item": "mystery_lilac",
+      "x": 420,
+      "y": 395
+     },
+     {
+      "item": "mystery_sky",
+      "x": 580,
+      "y": 395
+     },
+     {
+      "item": "mystery_lemon",
+      "x": 660,
+      "y": 395
+     },
+     {
+      "item": "counter",
+      "x": 860,
+      "y": 580
+     },
+     {
+      "item": "register",
+      "x": 860,
+      "y": 520
+     },
+     {
+      "item": "phone_box",
+      "x": 800,
+      "y": 525
+     },
+     {
+      "item": "tablet_box",
+      "x": 920,
+      "y": 525
+     },
+     {
+      "item": "plush_kitty",
+      "x": 360,
+      "y": 470
+     },
+     {
+      "item": "plush_bunny",
+      "x": 640,
+      "y": 470
+     },
+     {
+      "character": "p_kai",
+      "x": 700,
+      "y": 590
+     }
+    ]
+   },
+   {
+    "id": "shop_candy",
+    "name": "Candy & Toy Corner",
+    "emoji": "🍭",
+    "wallpaper": "shop-candy",
+    "floor": "mint-tile",
+    "drawer": [
+     "candy",
+     "toys",
+     "tech",
+     "mystery",
+     "food",
+     "gifts"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "claw",
+      "x": 150,
+      "y": 560
+     },
+     {
+      "item": "candy_jar",
+      "x": 400,
+      "y": 500
+     },
+     {
+      "item": "candy_jar",
+      "x": 500,
+      "y": 500
+     },
+     {
+      "item": "lollipop",
+      "x": 600,
+      "y": 560
+     },
+     {
+      "item": "cotton_candy",
+      "x": 700,
+      "y": 560
+     },
+     {
+      "item": "boba",
+      "x": 800,
+      "y": 560
+     },
+     {
+      "item": "board_game",
+      "x": 350,
+      "y": 580
+     },
+     {
+      "item": "balloon",
+      "x": 880,
+      "y": 480
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "creator",
+  "name": "Character Studio",
+  "emoji": "🎨",
+  "blurb": "Build your own humans and animals.",
+  "map": {
+   "x": 46,
+   "y": 74
+  },
+  "color": "#9df0c0",
+  "status": "open",
+  "rooms": []
+ },
+ {
+  "id": "airport",
+  "name": "Bowtie Airport",
+  "emoji": "✈️",
+  "blurb": "Preview: check-in, security, duty-free and a first-class cabin.",
+  "map": {
+   "x": 84,
+   "y": 28
+  },
+  "color": "#9ad8ff",
+  "status": "preview",
+  "rooms": [
+   {
+    "id": "airport_terminal",
+    "name": "Terminal",
+    "emoji": "🛄",
+    "wallpaper": "sky-clouds",
+    "floor": "school-lino",
+    "drawer": [
+     "airport",
+     "food",
+     "wear",
+     "tech"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "checkin",
+      "x": 220,
+      "y": 520
+     },
+     {
+      "item": "scanner",
+      "x": 480,
+      "y": 520
+     },
+     {
+      "item": "conveyor",
+      "x": 700,
+      "y": 580
+     },
+     {
+      "item": "suitcase",
+      "x": 700,
+      "y": 520
+     },
+     {
+      "item": "duty_free",
+      "x": 890,
+      "y": 520
+     },
+     {
+      "item": "passport",
+      "x": 220,
+      "y": 450
+     }
+    ]
+   },
+   {
+    "id": "airport_plane",
+    "name": "Airplane Cabin",
+    "emoji": "✈️",
+    "wallpaper": "cream-stripe",
+    "floor": "cream-carpet",
+    "drawer": [
+     "airport",
+     "food",
+     "wear",
+     "tech"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 250,
+      "y": 230
+     },
+     {
+      "item": "window",
+      "x": 750,
+      "y": 230
+     },
+     {
+      "item": "plane_seat",
+      "x": 250,
+      "y": 520
+     },
+     {
+      "item": "plane_seat",
+      "x": 450,
+      "y": 520
+     },
+     {
+      "item": "plane_seat",
+      "x": 750,
+      "y": 520
+     },
+     {
+      "item": "food_cart",
+      "x": 600,
+      "y": 580
+     },
+     {
+      "item": "plane_meal",
+      "x": 600,
+      "y": 505
+     },
+     {
+      "item": "neck_pillow",
+      "x": 450,
+      "y": 580
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "name": "Grand Ribbon Hotel",
+  "emoji": "🏨",
+  "blurb": "Preview: lobby, penthouse suite, spa salon and rooftop pool.",
+  "map": {
+   "x": 15,
+   "y": 28
+  },
+  "color": "#ffd1dc",
+  "status": "preview",
+  "rooms": [
+   {
+    "id": "hotel_lobby",
+    "name": "Lobby",
+    "emoji": "🛎️",
+    "wallpaper": "bow-print",
+    "floor": "cream-carpet",
+    "drawer": [
+     "hotel",
+     "food",
+     "wear"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 300,
+      "y": 230
+     },
+     {
+      "item": "front_desk",
+      "x": 550,
+      "y": 520
+     },
+     {
+      "item": "elevator",
+      "x": 870,
+      "y": 520
+     },
+     {
+      "item": "bell_cart",
+      "x": 250,
+      "y": 560
+     },
+     {
+      "item": "suitcase",
+      "x": 250,
+      "y": 480
+     },
+     {
+      "item": "plant",
+      "x": 720,
+      "y": 520
+     }
+    ]
+   },
+   {
+    "id": "hotel_penthouse",
+    "name": "Penthouse",
+    "emoji": "🛏️",
+    "wallpaper": "lilac-hearts",
+    "floor": "cream-carpet",
+    "drawer": [
+     "hotel",
+     "bedroom",
+     "food"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "king_bed",
+      "x": 350,
+      "y": 540
+     },
+     {
+      "item": "room_service",
+      "x": 650,
+      "y": 560
+     },
+     {
+      "item": "vanity",
+      "x": 850,
+      "y": 500
+     }
+    ]
+   },
+   {
+    "id": "hotel_spa",
+    "name": "Spa Salon",
+    "emoji": "💅",
+    "wallpaper": "pink-dots",
+    "floor": "mint-tile",
+    "drawer": [
+     "hotel",
+     "beauty"
+    ],
+    "preset": [
+     {
+      "item": "window",
+      "x": 500,
+      "y": 230
+     },
+     {
+      "item": "salon_chair",
+      "x": 300,
+      "y": 540
+     },
+     {
+      "item": "salon_chair",
+      "x": 650,
+      "y": 540
+     },
+     {
+      "item": "hair_dryer",
+      "x": 820,
+      "y": 470
+     },
+     {
+      "item": "curler",
+      "x": 300,
+      "y": 600
+     },
+     {
+      "item": "lip_ff4f7b",
+      "x": 380,
+      "y": 600
+     },
+     {
+      "item": "shadow_b49cff",
+      "x": 450,
+      "y": 600
+     }
+    ]
+   },
+   {
+    "id": "hotel_pool",
+    "name": "Rooftop Pool",
+    "emoji": "🏊",
+    "wallpaper": "sky-clouds",
+    "floor": "mint-tile",
+    "drawer": [
+     "hotel",
+     "food"
+    ],
+    "preset": [
+     {
+      "item": "pool",
+      "x": 500,
+      "y": 590
+     },
+     {
+      "item": "pool_float",
+      "x": 500,
+      "y": 560
+     },
+     {
+      "item": "lounger",
+      "x": 180,
+      "y": 560
+     },
+     {
+      "item": "lounger",
+      "x": 830,
+      "y": 560
+     },
+     {
+      "item": "boba",
+      "x": 830,
+      "y": 480
+     }
+    ]
+   }
+  ]
+ }
+]

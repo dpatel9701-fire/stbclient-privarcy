@@ -1,0 +1,34 @@
+{
+  "wallpapers": [
+    { "id": "pink-dots", "name": "Pink Polka", "pack": "core", "css": "radial-gradient(#fff 18%, transparent 20%) 0 0/34px 34px, radial-gradient(#fff 18%, transparent 20%) 17px 17px/34px 34px, #ffd3e4" },
+    { "id": "cream-stripe", "name": "Cream Stripe", "pack": "core", "css": "repeating-linear-gradient(90deg, #fff6e9 0 26px, #ffe9d2 26px 52px)" },
+    { "id": "bow-print", "name": "Red Bow Print", "pack": "core", "css": "radial-gradient(circle at 30% 40%, #ff6b8a 6%, transparent 7%) 0 0/60px 60px, radial-gradient(circle at 70% 40%, #ff6b8a 6%, transparent 7%) 0 0/60px 60px, radial-gradient(circle at 50% 42%, #e84d6f 4%, transparent 5%) 0 0/60px 60px, #fff4f6" },
+    { "id": "mint-gingham", "name": "Mint Gingham", "pack": "core", "css": "repeating-linear-gradient(0deg, rgba(255,255,255,.55) 0 18px, transparent 18px 36px), repeating-linear-gradient(90deg, rgba(255,255,255,.55) 0 18px, transparent 18px 36px), #bdeedd" },
+    { "id": "lilac-hearts", "name": "Lilac Hearts", "pack": "core", "css": "radial-gradient(#f6e7ff 22%, transparent 24%) 0 0/40px 40px, #dcc8ff" },
+    { "id": "sky-clouds", "name": "Baby Blue Clouds", "pack": "core", "css": "radial-gradient(ellipse 30px 14px at 25% 30%, #fff 90%, transparent) 0 0/120px 90px, radial-gradient(ellipse 22px 12px at 70% 70%, #fff 90%, transparent) 0 0/120px 90px, #c8e7ff" },
+    { "id": "school-cream", "name": "Classroom Cream", "pack": "core", "css": "linear-gradient(#fff8ea 0 78%, #ffd9a8 78% 80%, #fff1d6 80%)" },
+    { "id": "lab-tiles", "name": "Lab Tiles", "pack": "core", "css": "repeating-linear-gradient(0deg, #e7f7ff 0 38px, #cfeefd 38px 40px), #e7f7ff" },
+    { "id": "shop-candy", "name": "Candy Stripe", "pack": "core", "css": "repeating-linear-gradient(135deg, #ffe0ee 0 22px, #fff 22px 44px)" },
+    { "id": "rainbow-wash", "name": "Rainbow Wash", "pack": "rainbow", "css": "linear-gradient(180deg, #ffd1dc, #ffe9c2, #fffac2, #d4f7d4, #cfe8ff, #e6d4ff)" },
+    { "id": "neon-tiedye", "name": "Tie-Dye Swirl", "pack": "rainbow", "css": "conic-gradient(from 0deg at 50% 50%, #ff9ad5, #ffd36e, #9dffb0, #8fd3ff, #c79dff, #ff9ad5)" },
+    { "id": "xmas-plaid", "name": "Candy Cane Plaid", "pack": "christmas", "css": "repeating-linear-gradient(0deg, rgba(220,40,70,.25) 0 14px, transparent 14px 40px), repeating-linear-gradient(90deg, rgba(40,150,90,.22) 0 14px, transparent 14px 40px), #fff3f3" },
+    { "id": "xmas-snowflake", "name": "Snowflake Night", "pack": "christmas", "css": "radial-gradient(#fff 10%, transparent 12%) 0 0/30px 30px, radial-gradient(#fff 6%, transparent 8%) 15px 15px/30px 30px, #9fb7e8" },
+    { "id": "val-hearts", "name": "Sweetheart", "pack": "valentine", "css": "radial-gradient(#ff7aa2 16%, transparent 18%) 0 0/36px 36px, #ffe1ea" },
+    { "id": "easter-egg", "name": "Pastel Eggs", "pack": "easter", "css": "radial-gradient(ellipse 9px 12px, #ffe08a 90%, transparent) 0 0/48px 48px, radial-gradient(ellipse 9px 12px, #b9f2d0 90%, transparent) 24px 24px/48px 48px, #f6f0ff" },
+    { "id": "autumn-leaf", "name": "Autumn Leaves", "pack": "seasons", "css": "radial-gradient(#f4a261 14%, transparent 16%) 0 0/44px 44px, radial-gradient(#e9c46a 10%, transparent 12%) 22px 22px/44px 44px, #fff1e0" },
+    { "id": "summer-lemon", "name": "Summer Lemonade", "pack": "seasons", "css": "repeating-linear-gradient(45deg, #fff9c4 0 20px, #fffde8 20px 40px)" }
+  ],
+  "floors": [
+    { "id": "wood-honey", "name": "Honey Wood", "pack": "core", "css": "repeating-linear-gradient(90deg, #f3d3a7 0 80px, #e8c391 80px 82px), #f3d3a7" },
+    { "id": "pink-check", "name": "Strawberry Check", "pack": "core", "css": "conic-gradient(#ffc2d6 25%, #fff 0 50%, #ffc2d6 0 75%, #fff 0) 0 0/60px 60px" },
+    { "id": "cream-carpet", "name": "Cream Carpet", "pack": "core", "css": "radial-gradient(#fffaf2 30%, transparent 32%) 0 0/8px 8px, #fbefdc" },
+    { "id": "mint-tile", "name": "Mint Tile", "pack": "core", "css": "conic-gradient(#c9f2e3 25%, #e9fbf4 0 50%, #c9f2e3 0 75%, #e9fbf4 0) 0 0/50px 50px" },
+    { "id": "lilac-rug", "name": "Lilac Plush", "pack": "core", "css": "#e8dcff" },
+    { "id": "school-lino", "name": "School Lino", "pack": "core", "css": "conic-gradient(#d9ecff 25%, #f4f9ff 0 50%, #d9ecff 0 75%, #f4f9ff 0) 0 0/70px 70px" },
+    { "id": "rainbow-planks", "name": "Rainbow Planks", "pack": "rainbow", "css": "linear-gradient(90deg, #ffc8d8 0 16.6%, #ffe3b8 0 33.3%, #fff6b8 0 50%, #cdf5cd 0 66.6%, #c6e3ff 0 83.3%, #e2cdff 0)" },
+    { "id": "xmas-rug", "name": "Cozy Holly Rug", "pack": "christmas", "css": "repeating-linear-gradient(90deg, #d94a5c 0 30px, #fff 30px 40px, #3c9a6b 40px 70px, #fff 70px 80px)" },
+    { "id": "val-tile", "name": "Rose Tile", "pack": "valentine", "css": "conic-gradient(#ff9fb9 25%, #ffe4ec 0 50%, #ff9fb9 0 75%, #ffe4ec 0) 0 0/50px 50px" },
+    { "id": "easter-grass", "name": "Spring Grass", "pack": "easter", "css": "repeating-linear-gradient(80deg, #bff0b0 0 6px, #a8e59a 6px 10px)" },
+    { "id": "seasons-pumpkin", "name": "Pumpkin Patch", "pack": "seasons", "css": "repeating-linear-gradient(90deg, #f7c59f 0 60px, #efb084 60px 62px)" }
+  ]
+}

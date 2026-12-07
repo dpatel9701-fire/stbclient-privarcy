@@ -1,0 +1,3173 @@
+[
+ {
+  "id": "window",
+  "name": "Window",
+  "emoji": "🪟",
+  "pack": "core",
+  "category": "decor",
+  "layer": "wall",
+  "size": 150,
+  "tags": [],
+  "render": "window"
+ },
+ {
+  "id": "bow_bed",
+  "name": "Bow Bed",
+  "emoji": "🛏️",
+  "pack": "core",
+  "category": "bedroom",
+  "layer": "floor",
+  "size": 150,
+  "tags": [
+   "bed"
+  ],
+  "bow": true,
+  "hue": 335
+ },
+ {
+  "id": "cloud_crib",
+  "name": "Baby Crib",
+  "emoji": "🛏️",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "floor",
+  "size": 115,
+  "tags": [
+   "crib",
+   "bed"
+  ],
+  "hue": 200,
+  "bow": true
+ },
+ {
+  "id": "armchair",
+  "name": "Puffy Armchair",
+  "emoji": "🛋️",
+  "pack": "core",
+  "category": "living",
+  "layer": "floor",
+  "size": 105,
+  "tags": [
+   "seat"
+  ],
+  "hue": 275
+ },
+ {
+  "id": "sofa",
+  "name": "Strawberry Sofa",
+  "emoji": "🛋️",
+  "pack": "core",
+  "category": "living",
+  "layer": "floor",
+  "size": 115,
+  "tags": [
+   "seat"
+  ],
+  "hue": 340,
+  "bow": true
+ },
+ {
+  "id": "chair",
+  "name": "Café Chair",
+  "emoji": "🪑",
+  "pack": "core",
+  "category": "kitchen",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "seat"
+  ]
+ },
+ {
+  "id": "table",
+  "name": "Round Table",
+  "emoji": "🍽️",
+  "pack": "core",
+  "category": "kitchen",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "surface"
+  ],
+  "render": "table",
+  "color": "#ffd1e3",
+  "bow": true
+ },
+ {
+  "id": "vanity",
+  "name": "Vanity Mirror",
+  "emoji": "🪞",
+  "pack": "core",
+  "category": "bedroom",
+  "layer": "floor",
+  "size": 120,
+  "tags": [
+   "surface"
+  ],
+  "bow": true
+ },
+ {
+  "id": "wardrobe",
+  "name": "Wardrobe",
+  "emoji": "🚪",
+  "pack": "core",
+  "category": "bedroom",
+  "layer": "floor",
+  "size": 150,
+  "tags": [
+   "container"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "lamp",
+  "name": "Bunny Lamp",
+  "emoji": "💡",
+  "pack": "core",
+  "category": "lights",
+  "layer": "small",
+  "size": 60,
+  "tags": [
+   "light",
+   "holdable"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "floor_lamp",
+  "name": "Floor Lamp",
+  "emoji": "🏮",
+  "pack": "core",
+  "category": "lights",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "light"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "tv",
+  "name": "Telly",
+  "emoji": "📺",
+  "pack": "core",
+  "category": "living",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "tech",
+   "surface"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "fridge",
+  "name": "Cream Fridge",
+  "emoji": "🧊",
+  "pack": "core",
+  "category": "kitchen",
+  "layer": "floor",
+  "size": 140,
+  "tags": [
+   "container"
+  ]
+ },
+ {
+  "id": "stove",
+  "name": "Stove",
+  "emoji": "🍳",
+  "pack": "core",
+  "category": "kitchen",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "surface"
+  ]
+ },
+ {
+  "id": "sink",
+  "name": "Sink",
+  "emoji": "🚰",
+  "pack": "core",
+  "category": "bath",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "surface"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "bathtub",
+  "name": "Bubble Bath",
+  "emoji": "🛁",
+  "pack": "core",
+  "category": "bath",
+  "layer": "floor",
+  "size": 95,
+  "tags": [
+   "seat",
+   "bath"
+  ]
+ },
+ {
+  "id": "toilet",
+  "name": "Toilet",
+  "emoji": "🚽",
+  "pack": "core",
+  "category": "bath",
+  "layer": "floor",
+  "size": 85,
+  "tags": [
+   "seat"
+  ]
+ },
+ {
+  "id": "plant",
+  "name": "Pot Plant",
+  "emoji": "🪴",
+  "pack": "core",
+  "category": "decor",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "frame",
+  "name": "Kitty Portrait",
+  "emoji": "🖼️",
+  "pack": "core",
+  "category": "decor",
+  "layer": "wall",
+  "size": 80,
+  "tags": [],
+  "bow": true
+ },
+ {
+  "id": "clock",
+  "name": "Wall Clock",
+  "emoji": "🕰️",
+  "pack": "core",
+  "category": "decor",
+  "layer": "wall",
+  "size": 70,
+  "tags": []
+ },
+ {
+  "id": "rug_heart",
+  "name": "Heart Rug",
+  "emoji": "💗",
+  "pack": "core",
+  "category": "decor",
+  "layer": "floor",
+  "size": 60,
+  "tags": [],
+  "render": "rug",
+  "color": "#ffb3cc"
+ },
+ {
+  "id": "rug_round",
+  "name": "Cream Rug",
+  "emoji": "⚪",
+  "pack": "core",
+  "category": "decor",
+  "layer": "floor",
+  "size": 60,
+  "tags": [],
+  "render": "rug",
+  "color": "#fff1d9"
+ },
+ {
+  "id": "bookshelf",
+  "name": "Bookshelf",
+  "emoji": "📚",
+  "pack": "core",
+  "category": "living",
+  "layer": "floor",
+  "size": 120,
+  "tags": [
+   "container"
+  ]
+ },
+ {
+  "id": "piano",
+  "name": "Toy Piano",
+  "emoji": "🎹",
+  "pack": "core",
+  "category": "living",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "surface"
+  ],
+  "tap": "music"
+ },
+ {
+  "id": "highchair",
+  "name": "High Chair",
+  "emoji": "🪑",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "floor",
+  "size": 85,
+  "tags": [
+   "seat"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "stroller",
+  "name": "Stroller",
+  "emoji": "🛒",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "floor",
+  "size": 85,
+  "tags": [
+   "seat"
+  ],
+  "hue": 275
+ },
+ {
+  "id": "changing",
+  "name": "Changing Table",
+  "emoji": "🧺",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "surface"
+  ],
+  "render": "table",
+  "color": "#e2d4ff"
+ },
+ {
+  "id": "mobile",
+  "name": "Star Mobile",
+  "emoji": "⭐",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "wall",
+  "size": 60,
+  "tags": [],
+  "tap": "sparkle"
+ },
+ {
+  "id": "bottle",
+  "name": "Baby Bottle",
+  "emoji": "🍼",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "pacifier",
+  "name": "Pacifier",
+  "emoji": "🍭",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable",
+   "baby-toy"
+  ]
+ },
+ {
+  "id": "rattle",
+  "name": "Rattle",
+  "emoji": "🪇",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable",
+   "baby-toy"
+  ],
+  "tap": "music"
+ },
+ {
+  "id": "duck",
+  "name": "Rubber Ducky",
+  "emoji": "🐤",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable",
+   "baby-toy"
+  ]
+ },
+ {
+  "id": "nappy",
+  "name": "Nappy",
+  "emoji": "🩲",
+  "pack": "core",
+  "category": "nursery",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "cake",
+  "name": "Strawberry Shortcake",
+  "emoji": "🍰",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "cupcake",
+  "name": "Cupcake",
+  "emoji": "🧁",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "donut",
+  "name": "Sprinkle Donut",
+  "emoji": "🍩",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "cookie",
+  "name": "Bow Cookie",
+  "emoji": "🍪",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "emoji": "🍎",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "sushi",
+  "name": "Sushi",
+  "emoji": "🍣",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "pancakes",
+  "name": "Pancakes",
+  "emoji": "🥞",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "tea",
+  "name": "Teacup",
+  "emoji": "🍵",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "milk",
+  "name": "Milk",
+  "emoji": "🥛",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "juice",
+  "name": "Juice Box",
+  "emoji": "🧃",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "boba",
+  "name": "Boba Tea",
+  "emoji": "🧋",
+  "pack": "core",
+  "category": "food",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "plush_kitty",
+  "name": "Kitty Plush",
+  "emoji": "🐱",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "bow": true
+ },
+ {
+  "id": "plush_bear",
+  "name": "Bear Plush",
+  "emoji": "🧸",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable",
+   "plush"
+  ]
+ },
+ {
+  "id": "plush_bunny",
+  "name": "Bunny Plush",
+  "emoji": "🐰",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ]
+ },
+ {
+  "id": "ball",
+  "name": "Bouncy Ball",
+  "emoji": "⚽",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "holdable"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "blocks",
+  "name": "Toy Blocks",
+  "emoji": "🧱",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "kite",
+  "name": "Kite",
+  "emoji": "🪁",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "phone",
+  "name": "Smartphone",
+  "emoji": "📱",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable",
+   "tech"
+  ]
+ },
+ {
+  "id": "ipad",
+  "name": "Tablet",
+  "emoji": "📲",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "holdable",
+   "tech"
+  ]
+ },
+ {
+  "id": "laptop",
+  "name": "Laptop",
+  "emoji": "💻",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "holdable",
+   "tech"
+  ]
+ },
+ {
+  "id": "headphones",
+  "name": "Headphones",
+  "emoji": "🎧",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "wear:head",
+   "tech"
+  ]
+ },
+ {
+  "id": "camera",
+  "name": "Camera",
+  "emoji": "📷",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable",
+   "tech"
+  ]
+ },
+ {
+  "id": "backpack_pink",
+  "name": "Pink Backpack",
+  "emoji": "🎒",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "wear:back"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "backpack_blue",
+  "name": "Blue Backpack",
+  "emoji": "🎒",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "wear:back"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "sunglasses",
+  "name": "Heart Shades",
+  "emoji": "🕶️",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "wear:face"
+  ]
+ },
+ {
+  "id": "crown",
+  "name": "Tiara",
+  "emoji": "👑",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "wear:head"
+  ]
+ },
+ {
+  "id": "handbag",
+  "name": "Handbag",
+  "emoji": "👛",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "umbrella",
+  "name": "Umbrella",
+  "emoji": "☂️",
+  "pack": "core",
+  "category": "wear",
+  "layer": "small",
+  "size": 48,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "blush_ff9ebb",
+  "name": "Peach Blush",
+  "emoji": "🌸",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "makeup:blush:#ff9ebb"
+  ]
+ },
+ {
+  "id": "blush_ff6fa3",
+  "name": "Berry Blush",
+  "emoji": "💮",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "makeup:blush:#ff6fa3"
+  ]
+ },
+ {
+  "id": "lip_ff4f7b",
+  "name": "Cherry Lipstick",
+  "emoji": "💄",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:lipstick:#ff4f7b"
+  ],
+  "hue": 350
+ },
+ {
+  "id": "lip_c94fff",
+  "name": "Grape Gloss",
+  "emoji": "💄",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:lipstick:#c94fff"
+  ],
+  "hue": 265
+ },
+ {
+  "id": "lip_ff9a62",
+  "name": "Coral Gloss",
+  "emoji": "💄",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:lipstick:#ff9a62"
+  ],
+  "hue": 25
+ },
+ {
+  "id": "shadow_b49cff",
+  "name": "Lilac Shadow",
+  "emoji": "🎨",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:eyeshadow:#b49cff"
+  ],
+  "hue": 350
+ },
+ {
+  "id": "shadow_7fd6ff",
+  "name": "Sky Shadow",
+  "emoji": "🎨",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:eyeshadow:#7fd6ff"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "shadow_ffd36e",
+  "name": "Gold Shimmer",
+  "emoji": "🎨",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "makeup:eyeshadow:#ffd36e"
+  ],
+  "hue": 50
+ },
+ {
+  "id": "sticker_star",
+  "name": "Star Sticker",
+  "emoji": "⭐",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 26,
+  "tags": [
+   "makeup:sticker:⭐"
+  ]
+ },
+ {
+  "id": "sticker_heart",
+  "name": "Heart Sticker",
+  "emoji": "💗",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 26,
+  "tags": [
+   "makeup:sticker:💗"
+  ]
+ },
+ {
+  "id": "brush",
+  "name": "Hairbrush",
+  "emoji": "🪮",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "hairtool"
+  ]
+ },
+ {
+  "id": "curler",
+  "name": "Hair Curler",
+  "emoji": "🌀",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "hairtool:curly"
+  ]
+ },
+ {
+  "id": "scissors",
+  "name": "Styling Scissors",
+  "emoji": "✂️",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "hairtool:short"
+  ]
+ },
+ {
+  "id": "dye_ff9ecf",
+  "name": "Pink Dye",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "dye:#ff9ecf"
+  ],
+  "hue": 350
+ },
+ {
+  "id": "dye_9ad8ff",
+  "name": "Blue Dye",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "dye:#9ad8ff"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "dye_c4a7ff",
+  "name": "Lilac Dye",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "dye:#c4a7ff"
+  ],
+  "hue": 270
+ },
+ {
+  "id": "dye_9df0c0",
+  "name": "Mint Dye",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "dye:#9df0c0"
+  ],
+  "hue": 150
+ },
+ {
+  "id": "nail_polish",
+  "name": "Nail Polish",
+  "emoji": "💅",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "makeup:sticker:💅"
+  ]
+ },
+ {
+  "id": "perfume",
+  "name": "Perfume",
+  "emoji": "🌷",
+  "pack": "core",
+  "category": "beauty",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "sparkle"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "cloud_bed",
+  "name": "Cloud Bed",
+  "emoji": "☁️",
+  "pack": "rainbow",
+  "category": "bedroom",
+  "layer": "floor",
+  "size": 140,
+  "tags": [
+   "bed"
+  ]
+ },
+ {
+  "id": "rainbow_arch",
+  "name": "Rainbow Arch",
+  "emoji": "🌈",
+  "pack": "rainbow",
+  "category": "decor",
+  "layer": "wall",
+  "size": 110,
+  "tags": []
+ },
+ {
+  "id": "unicorn_rocker",
+  "name": "Unicorn Rocker",
+  "emoji": "🦄",
+  "pack": "rainbow",
+  "category": "toys",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "seat"
+  ]
+ },
+ {
+  "id": "rainbow_lamp",
+  "name": "Rainbow Lamp",
+  "emoji": "🔮",
+  "pack": "rainbow",
+  "category": "lights",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "light",
+   "holdable"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "tiedye_bean",
+  "name": "Tie-Dye Beanbag",
+  "emoji": "🫘",
+  "pack": "rainbow",
+  "category": "living",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "seat"
+  ],
+  "hue": 275
+ },
+ {
+  "id": "rainbow_cake",
+  "name": "Rainbow Cake",
+  "emoji": "🎂",
+  "pack": "rainbow",
+  "category": "food",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "rainbow_pop",
+  "name": "Rainbow Lolly",
+  "emoji": "🍭",
+  "pack": "rainbow",
+  "category": "food",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "unicorn_plush",
+  "name": "Unicorn Plush",
+  "emoji": "🦄",
+  "pack": "rainbow",
+  "category": "toys",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ]
+ },
+ {
+  "id": "tiedye_shirt",
+  "name": "Tie-Dye Tee",
+  "emoji": "👕",
+  "pack": "rainbow",
+  "category": "wear",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "outfit:tiedye"
+  ],
+  "hue": 265
+ },
+ {
+  "id": "xmas_tree",
+  "name": "Christmas Tree",
+  "emoji": "🎄",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "floor",
+  "size": 170,
+  "tags": [
+   "surface"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "fireplace",
+  "name": "Fireplace",
+  "emoji": "🔥",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "floor",
+  "size": 100,
+  "tags": [
+   "light"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "stocking",
+  "name": "Stocking",
+  "emoji": "🧦",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "wall",
+  "size": 60,
+  "tags": [],
+  "hue": 350
+ },
+ {
+  "id": "wreath",
+  "name": "Wreath",
+  "emoji": "💚",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "wall",
+  "size": 70,
+  "tags": []
+ },
+ {
+  "id": "present_xmas",
+  "name": "Wrapped Present",
+  "emoji": "🎁",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#e84d6f"
+ },
+ {
+  "id": "cookies_milk",
+  "name": "Cookies & Milk",
+  "emoji": "🍪",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "hue": 20
+ },
+ {
+  "id": "candy_cane",
+  "name": "Candy Cane",
+  "emoji": "🍬",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "gingerbread",
+  "name": "Gingerbread Pal",
+  "emoji": "🧑‍🍳",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "snowglobe",
+  "name": "Snow Globe",
+  "emoji": "🔮",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "holdable"
+  ],
+  "tap": "sparkle",
+  "hue": 200
+ },
+ {
+  "id": "santa_hat",
+  "name": "Santa Hat",
+  "emoji": "🎅",
+  "pack": "christmas",
+  "category": "wear",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "hat:santa"
+  ]
+ },
+ {
+  "id": "sleigh",
+  "name": "Toy Sleigh",
+  "emoji": "🛷",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "seat"
+  ]
+ },
+ {
+  "id": "xmas_lights",
+  "name": "Twinkle Lights",
+  "emoji": "✨",
+  "pack": "christmas",
+  "category": "holiday",
+  "layer": "wall",
+  "size": 60,
+  "tags": [
+   "light"
+  ],
+  "tap": "toggle"
+ },
+ {
+  "id": "heart_choc",
+  "name": "Heart Chocolates",
+  "emoji": "🍫",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "love_letter",
+  "name": "Love Letter",
+  "emoji": "💌",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "roses",
+  "name": "Rose Bouquet",
+  "emoji": "💐",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "val_teddy",
+  "name": "Valentine Teddy",
+  "emoji": "🧸",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "bow": true,
+  "hue": 345
+ },
+ {
+  "id": "heart_balloon",
+  "name": "Heart Balloon",
+  "emoji": "🎈",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "small",
+  "size": 60,
+  "tags": [
+   "holdable"
+  ],
+  "hue": 345
+ },
+ {
+  "id": "heart_sofa",
+  "name": "Heart Loveseat",
+  "emoji": "🛋️",
+  "pack": "valentine",
+  "category": "valentine",
+  "layer": "floor",
+  "size": 110,
+  "tags": [
+   "seat"
+  ],
+  "hue": 345
+ },
+ {
+  "id": "cupid_bow",
+  "name": "Cupid Wings",
+  "emoji": "🪽",
+  "pack": "valentine",
+  "category": "wear",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "wings:angel"
+  ]
+ },
+ {
+  "id": "egg_basket",
+  "name": "Egg Basket",
+  "emoji": "🧺",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable",
+   "container"
+  ]
+ },
+ {
+  "id": "egg_pink",
+  "name": "Painted Egg",
+  "emoji": "🥚",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable",
+   "food"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "egg_gold",
+  "name": "Golden Egg",
+  "emoji": "🥚",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable"
+  ],
+  "tap": "sparkle",
+  "hue": 45,
+  "giftOnly": true
+ },
+ {
+  "id": "tulips",
+  "name": "Tulips",
+  "emoji": "🌷",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "chick",
+  "name": "Spring Chick",
+  "emoji": "🐣",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable",
+   "plush"
+  ]
+ },
+ {
+  "id": "bunny_ears",
+  "name": "Bunny Ears",
+  "emoji": "🐰",
+  "pack": "easter",
+  "category": "wear",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "hat:bunnyears"
+  ]
+ },
+ {
+  "id": "picnic",
+  "name": "Picnic Blanket",
+  "emoji": "🧺",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "floor",
+  "size": 50,
+  "tags": [
+   "seat"
+  ],
+  "render": "rug",
+  "color": "#ffb7c5"
+ },
+ {
+  "id": "carrot_cake",
+  "name": "Carrot Cake",
+  "emoji": "🥕",
+  "pack": "easter",
+  "category": "easter",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "spring_cherry",
+  "name": "Cherry Blossom",
+  "emoji": "🌸",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "floor",
+  "size": 130,
+  "tags": []
+ },
+ {
+  "id": "summer_fan",
+  "name": "Fan",
+  "emoji": "🪭",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "summer_icecream",
+  "name": "Ice Cream",
+  "emoji": "🍦",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "summer_watermelon",
+  "name": "Watermelon",
+  "emoji": "🍉",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "autumn_pumpkin",
+  "name": "Pumpkin",
+  "emoji": "🎃",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "floor",
+  "size": 60,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "autumn_leaves",
+  "name": "Leaf Pile",
+  "emoji": "🍂",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "floor",
+  "size": 50,
+  "tags": []
+ },
+ {
+  "id": "autumn_pie",
+  "name": "Apple Pie",
+  "emoji": "🥧",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ]
+ },
+ {
+  "id": "winter_snowman",
+  "name": "Snowman Decor",
+  "emoji": "⛄",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "floor",
+  "size": 90,
+  "tags": []
+ },
+ {
+  "id": "winter_cocoa",
+  "name": "Hot Cocoa",
+  "emoji": "☕",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "drink",
+   "holdable"
+  ]
+ },
+ {
+  "id": "winter_mittens",
+  "name": "Mittens",
+  "emoji": "🧤",
+  "pack": "seasons",
+  "category": "seasons",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "holdable"
+  ]
+ },
+ {
+  "id": "desk",
+  "name": "Student Desk",
+  "emoji": "🪑",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "floor",
+  "size": 75,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "table",
+  "color": "#ffe0b8"
+ },
+ {
+  "id": "kid_chair",
+  "name": "Kid Chair",
+  "emoji": "🪑",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "floor",
+  "size": 62,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "school"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "teacher_desk",
+  "name": "Teacher Desk",
+  "emoji": "🗄️",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "floor",
+  "size": 85,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "table",
+  "color": "#e8c391"
+ },
+ {
+  "id": "chalkboard",
+  "name": "Chalkboard",
+  "emoji": "🟩",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "wall",
+  "size": 150,
+  "tags": [],
+  "locations": [
+   "school"
+  ],
+  "render": "board",
+  "tap": "board",
+  "lines": [
+   "ABC",
+   "123",
+   "Hello!"
+  ]
+ },
+ {
+  "id": "smartboard",
+  "name": "Smartboard",
+  "emoji": "🖥️",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "wall",
+  "size": 150,
+  "tags": [],
+  "locations": [
+   "school"
+  ],
+  "render": "board",
+  "tap": "board",
+  "lines": [
+   "🌍 Earth",
+   "🪐 Saturn",
+   "🦕 Dinos!"
+  ],
+  "color": "#2b3a67"
+ },
+ {
+  "id": "cubbies",
+  "name": "Cubbies",
+  "emoji": "🗃️",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "floor",
+  "size": 100,
+  "tags": [
+   "container",
+   "surface"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "shelf",
+  "color": "#ffe08a",
+  "levels": [
+   0.04,
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "school_backpack",
+  "name": "School Backpack",
+  "emoji": "🎒",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "wear:back"
+  ],
+  "locations": [
+   "school"
+  ],
+  "hue": 45
+ },
+ {
+  "id": "school_ipad",
+  "name": "Class iPad",
+  "emoji": "📲",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "holdable",
+   "tech"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "water_bottle",
+  "name": "Water Bottle",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "drink",
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "lunchbox",
+  "name": "Lunchbox",
+  "emoji": "🍱",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "crayons",
+  "name": "Crayons",
+  "emoji": "🖍️",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "paints",
+  "name": "Paint Palette",
+  "emoji": "🎨",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "glue",
+  "name": "Glue Stick",
+  "emoji": "🧴",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "hue": 50
+ },
+ {
+  "id": "pencil",
+  "name": "Pencil",
+  "emoji": "✏️",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "books",
+  "name": "Story Books",
+  "emoji": "📚",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "ruler",
+  "name": "Ruler",
+  "emoji": "📏",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "easel",
+  "name": "Art Easel",
+  "emoji": "🖼️",
+  "pack": "core",
+  "category": "classroom",
+  "layer": "floor",
+  "size": 110,
+  "tags": [],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "globe",
+  "name": "Globe",
+  "emoji": "🌍",
+  "pack": "core",
+  "category": "supplies",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "alphabet_rug",
+  "name": "Alphabet Rug",
+  "emoji": "🔤",
+  "pack": "core",
+  "category": "grade",
+  "layer": "floor",
+  "size": 60,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "rug",
+  "color": "#ffe08a"
+ },
+ {
+  "id": "nap_mat",
+  "name": "Nap Mat",
+  "emoji": "🟦",
+  "pack": "core",
+  "category": "grade",
+  "layer": "floor",
+  "size": 40,
+  "tags": [
+   "bed"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "rug",
+  "color": "#a7d8ff"
+ },
+ {
+  "id": "abc_blocks",
+  "name": "ABC Blocks",
+  "emoji": "🔠",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 38,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "reading_tent",
+  "name": "Reading Tent",
+  "emoji": "⛺",
+  "pack": "core",
+  "category": "grade",
+  "layer": "floor",
+  "size": 110,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "number_line",
+  "name": "Number Line",
+  "emoji": "🔢",
+  "pack": "core",
+  "category": "grade",
+  "layer": "wall",
+  "size": 70,
+  "tags": [],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "terrarium",
+  "name": "Class Terrarium",
+  "emoji": "🌱",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "class_hamster",
+  "name": "Class Hamster",
+  "emoji": "🐹",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "times_chart",
+  "name": "Times Table",
+  "emoji": "✖️",
+  "pack": "core",
+  "category": "grade",
+  "layer": "wall",
+  "size": 70,
+  "tags": [],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "world_map",
+  "name": "World Map",
+  "emoji": "🗺️",
+  "pack": "core",
+  "category": "grade",
+  "layer": "wall",
+  "size": 100,
+  "tags": [],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "laptop_cart",
+  "name": "Laptop Cart",
+  "emoji": "💻",
+  "pack": "core",
+  "category": "grade",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "table",
+  "color": "#d9ecff"
+ },
+ {
+  "id": "robot_kit",
+  "name": "Robot Kit",
+  "emoji": "🤖",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "music"
+ },
+ {
+  "id": "solar_model",
+  "name": "Solar System",
+  "emoji": "🪐",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "trophy",
+  "name": "Spelling Trophy",
+  "emoji": "🏆",
+  "pack": "core",
+  "category": "grade",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "lab_bench",
+  "name": "Lab Bench",
+  "emoji": "🧪",
+  "pack": "core",
+  "category": "lab",
+  "layer": "floor",
+  "size": 85,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "table",
+  "color": "#bfeedd"
+ },
+ {
+  "id": "beaker_red",
+  "name": "Red Potion",
+  "emoji": "⚗️",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 66,
+  "tags": [
+   "holdable",
+   "beaker"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "beaker",
+  "color": "#ff6b8a",
+  "mix": "r"
+ },
+ {
+  "id": "beaker_yellow",
+  "name": "Yellow Potion",
+  "emoji": "⚗️",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 66,
+  "tags": [
+   "holdable",
+   "beaker"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "beaker",
+  "color": "#ffd166",
+  "mix": "y"
+ },
+ {
+  "id": "beaker_blue",
+  "name": "Blue Potion",
+  "emoji": "⚗️",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 66,
+  "tags": [
+   "holdable",
+   "beaker"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "beaker",
+  "color": "#5ab8ff",
+  "mix": "b"
+ },
+ {
+  "id": "beaker_clear",
+  "name": "Clear Potion",
+  "emoji": "⚗️",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 66,
+  "tags": [
+   "holdable",
+   "beaker"
+  ],
+  "locations": [
+   "school"
+  ],
+  "render": "beaker",
+  "color": "#ffffff",
+  "mix": ""
+ },
+ {
+  "id": "microscope",
+  "name": "Microscope",
+  "emoji": "🔬",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 56,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "microscope"
+ },
+ {
+  "id": "volcano",
+  "name": "Bubbly Volcano",
+  "emoji": "🌋",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 60,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "erupt"
+ },
+ {
+  "id": "magnet",
+  "name": "Magnet",
+  "emoji": "🧲",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "goggles",
+  "name": "Safety Goggles",
+  "emoji": "🥽",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "wear:face"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "labcoat",
+  "name": "Lab Coat",
+  "emoji": "🥼",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "outfit:labcoat"
+  ],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "dna",
+  "name": "DNA Model",
+  "emoji": "🧬",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "telescope",
+  "name": "Telescope",
+  "emoji": "🔭",
+  "pack": "core",
+  "category": "lab",
+  "layer": "floor",
+  "size": 90,
+  "tags": [],
+  "locations": [
+   "school"
+  ]
+ },
+ {
+  "id": "petri",
+  "name": "Petri Dish",
+  "emoji": "🧫",
+  "pack": "core",
+  "category": "lab",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "school"
+  ],
+  "tap": "microscope"
+ },
+ {
+  "id": "shop_shelf",
+  "name": "Gift Shelf",
+  "emoji": "🗄️",
+  "pack": "core",
+  "category": "shop",
+  "layer": "floor",
+  "size": 150,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "render": "shelf",
+  "color": "#ffd1e3",
+  "levels": [
+   0.04,
+   0.5,
+   1.0
+  ]
+ },
+ {
+  "id": "counter",
+  "name": "Bow Counter",
+  "emoji": "🧁",
+  "pack": "core",
+  "category": "shop",
+  "layer": "floor",
+  "size": 95,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "render": "table",
+  "color": "#ffc2d6",
+  "bow": true
+ },
+ {
+  "id": "register",
+  "name": "Cash Register",
+  "emoji": "🧾",
+  "pack": "core",
+  "category": "shop",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "music"
+ },
+ {
+  "id": "dispenser",
+  "name": "Daily Gift Dispenser",
+  "emoji": "🎰",
+  "pack": "core",
+  "category": "shop",
+  "layer": "floor",
+  "size": 150,
+  "tags": [],
+  "locations": [
+   "shop"
+  ],
+  "tap": "dispense",
+  "bow": true,
+  "render": "machine",
+  "color": "#ff8fb8",
+  "lines": [
+   "🎁",
+   "🎀",
+   "💝",
+   "🎁"
+  ]
+ },
+ {
+  "id": "claw",
+  "name": "Claw Machine",
+  "emoji": "🕹️",
+  "pack": "core",
+  "category": "shop",
+  "layer": "floor",
+  "size": 140,
+  "tags": [],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unwrap",
+  "render": "machine",
+  "color": "#c4a7ff",
+  "lines": [
+   "🧸",
+   "🐰",
+   "🐱",
+   "🦄"
+  ]
+ },
+ {
+  "id": "mystery_pink",
+  "name": "Pink Mystery Box",
+  "emoji": "🎁",
+  "pack": "core",
+  "category": "mystery",
+  "layer": "small",
+  "size": 48,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#ff8fb8"
+ },
+ {
+  "id": "mystery_lilac",
+  "name": "Lilac Mystery Box",
+  "emoji": "🎁",
+  "pack": "core",
+  "category": "mystery",
+  "layer": "small",
+  "size": 48,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#b49cff"
+ },
+ {
+  "id": "mystery_sky",
+  "name": "Sky Mystery Box",
+  "emoji": "🎁",
+  "pack": "core",
+  "category": "mystery",
+  "layer": "small",
+  "size": 48,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#7fd6ff"
+ },
+ {
+  "id": "mystery_lemon",
+  "name": "Lemon Mystery Box",
+  "emoji": "🎁",
+  "pack": "core",
+  "category": "mystery",
+  "layer": "small",
+  "size": 48,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#ffd166"
+ },
+ {
+  "id": "phone_box",
+  "name": "Phone Box",
+  "emoji": "📦",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unbox",
+  "lines": [
+   "phone"
+  ]
+ },
+ {
+  "id": "tablet_box",
+  "name": "Tablet Box",
+  "emoji": "📦",
+  "pack": "core",
+  "category": "tech",
+  "layer": "small",
+  "size": 56,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "unbox",
+  "lines": [
+   "ipad"
+  ],
+  "hue": 200
+ },
+ {
+  "id": "candy_jar",
+  "name": "Candy Jar",
+  "emoji": "🫙",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "container"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "tap": "sparkle"
+ },
+ {
+  "id": "lollipop",
+  "name": "Lollipop",
+  "emoji": "🍭",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 40,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "gummy",
+  "name": "Gummy Bears",
+  "emoji": "🐻",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 32,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "choco",
+  "name": "Chocolate Bar",
+  "emoji": "🍫",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "candy",
+  "name": "Wrapped Candy",
+  "emoji": "🍬",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "cotton_candy",
+  "name": "Cotton Candy",
+  "emoji": "🍡",
+  "pack": "core",
+  "category": "candy",
+  "layer": "small",
+  "size": 42,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "balloon",
+  "name": "Balloon",
+  "emoji": "🎈",
+  "pack": "core",
+  "category": "shop",
+  "layer": "small",
+  "size": 60,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "board_game",
+  "name": "Board Game",
+  "emoji": "🎲",
+  "pack": "core",
+  "category": "toys",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "shop"
+  ]
+ },
+ {
+  "id": "gift_phone_case",
+  "name": "Bow Phone Case",
+  "emoji": "🎀",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": false
+ },
+ {
+  "id": "gift_charm",
+  "name": "Lucky Charm",
+  "emoji": "🍀",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_star_wand",
+  "name": "Star Wand",
+  "emoji": "🪄",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_ribbon_plush",
+  "name": "Ribbon Kitty XL",
+  "emoji": "😺",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_jewel",
+  "name": "Pink Jewel",
+  "emoji": "💎",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_music_box",
+  "name": "Music Box",
+  "emoji": "🎶",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_snow_bunny",
+  "name": "Snow Bunny",
+  "emoji": "🐇",
+  "pack": "christmas",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_ornament",
+  "name": "Golden Ornament",
+  "emoji": "🌟",
+  "pack": "christmas",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_rose_crown",
+  "name": "Rose Crown",
+  "emoji": "🌹",
+  "pack": "valentine",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_rainbow_wings",
+  "name": "Rainbow Wings",
+  "emoji": "🦋",
+  "pack": "rainbow",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_robot_pet",
+  "name": "Robo Pup",
+  "emoji": "🐶",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_mochi",
+  "name": "Mochi Friend",
+  "emoji": "🍡",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "holdable",
+   "plush"
+  ],
+  "giftOnly": true,
+  "tap": "sparkle",
+  "bow": true
+ },
+ {
+  "id": "gift_box_daily",
+  "name": "Daily Present",
+  "emoji": "🎁",
+  "pack": "core",
+  "category": "gifts",
+  "layer": "small",
+  "size": 50,
+  "tags": [
+   "holdable"
+  ],
+  "tap": "unwrap",
+  "render": "gift",
+  "color": "#ff6f91",
+  "giftOnly": true
+ },
+ {
+  "id": "checkin",
+  "name": "Check-in Desk",
+  "emoji": "🛂",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 110,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "airport"
+  ],
+  "render": "table",
+  "color": "#cfe8ff"
+ },
+ {
+  "id": "scanner",
+  "name": "Security Scanner",
+  "emoji": "🚪",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 150,
+  "tags": [],
+  "locations": [
+   "airport"
+  ],
+  "tap": "sparkle",
+  "hue": 200
+ },
+ {
+  "id": "conveyor",
+  "name": "Luggage Belt",
+  "emoji": "🛄",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "airport"
+  ]
+ },
+ {
+  "id": "suitcase",
+  "name": "Suitcase",
+  "emoji": "🧳",
+  "pack": "core",
+  "category": "airport",
+  "layer": "small",
+  "size": 46,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "airport"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "passport",
+  "name": "Passport",
+  "emoji": "🛂",
+  "pack": "core",
+  "category": "airport",
+  "layer": "small",
+  "size": 30,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "airport"
+  ]
+ },
+ {
+  "id": "duty_free",
+  "name": "Candy Kiosk",
+  "emoji": "🍬",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 110,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "airport"
+  ],
+  "bow": true
+ },
+ {
+  "id": "plane_seat",
+  "name": "First-Class Seat",
+  "emoji": "💺",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 95,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "airport"
+  ]
+ },
+ {
+  "id": "food_cart",
+  "name": "Food Cart",
+  "emoji": "🛒",
+  "pack": "core",
+  "category": "airport",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "airport"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "plane_meal",
+  "name": "Plane Meal",
+  "emoji": "🍱",
+  "pack": "core",
+  "category": "airport",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "airport"
+  ]
+ },
+ {
+  "id": "neck_pillow",
+  "name": "Neck Pillow",
+  "emoji": "🥯",
+  "pack": "core",
+  "category": "airport",
+  "layer": "small",
+  "size": 34,
+  "tags": [
+   "holdable"
+  ],
+  "locations": [
+   "airport"
+  ]
+ },
+ {
+  "id": "bell_cart",
+  "name": "Bellhop Cart",
+  "emoji": "🛒",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 100,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "hotel"
+  ],
+  "hue": 45
+ },
+ {
+  "id": "elevator",
+  "name": "Elevator",
+  "emoji": "🛗",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 160,
+  "tags": [],
+  "locations": [
+   "hotel"
+  ],
+  "tap": "music"
+ },
+ {
+  "id": "front_desk",
+  "name": "Front Desk",
+  "emoji": "🛎️",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 90,
+  "tags": [
+   "surface"
+  ],
+  "locations": [
+   "hotel"
+  ],
+  "tap": "music",
+  "render": "table",
+  "color": "#ffe08a",
+  "bow": true
+ },
+ {
+  "id": "king_bed",
+  "name": "Penthouse Bed",
+  "emoji": "🛏️",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 165,
+  "tags": [
+   "bed"
+  ],
+  "locations": [
+   "hotel"
+  ],
+  "bow": true,
+  "hue": 45
+ },
+ {
+  "id": "room_service",
+  "name": "Room Service",
+  "emoji": "🍽️",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "small",
+  "size": 44,
+  "tags": [
+   "food",
+   "holdable"
+  ],
+  "locations": [
+   "hotel"
+  ]
+ },
+ {
+  "id": "salon_chair",
+  "name": "Salon Chair",
+  "emoji": "💺",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 100,
+  "tags": [
+   "seat"
+  ],
+  "locations": [
+   "hotel"
+  ],
+  "hue": 335
+ },
+ {
+  "id": "hair_dryer",
+  "name": "Hair Dryer",
+  "emoji": "💨",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "small",
+  "size": 36,
+  "tags": [
+   "hairtool:bob"
+  ],
+  "locations": [
+   "hotel"
+  ]
+ },
+ {
+  "id": "pool_float",
+  "name": "Pool Float",
+  "emoji": "🛟",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "seat",
+   "bath"
+  ],
+  "locations": [
+   "hotel"
+  ]
+ },
+ {
+  "id": "lounger",
+  "name": "Sun Lounger",
+  "emoji": "🏖️",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 80,
+  "tags": [
+   "bed"
+  ],
+  "locations": [
+   "hotel"
+  ]
+ },
+ {
+  "id": "pool",
+  "name": "Rooftop Pool",
+  "emoji": "🟦",
+  "pack": "core",
+  "category": "hotel",
+  "layer": "floor",
+  "size": 70,
+  "tags": [
+   "seat",
+   "bath"
+  ],
+  "locations": [
+   "hotel"
+  ],
+  "render": "rug",
+  "color": "#8fd3ff"
+ }
+]

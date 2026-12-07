@@ -1,0 +1,14 @@
+[
+  { "id": "core", "name": "Kawaii Bow & Pastel Core", "emoji": "🎀", "core": true, "defaultEnabled": true, "color": "#ff8fb8",
+    "description": "Pastel pink, cream and red-bow furniture, café treats, plushies and every everyday prop in town." },
+  { "id": "rainbow", "name": "Rainbow Pack", "emoji": "🌈", "defaultEnabled": true, "color": "#b49cff",
+    "description": "Pastel & neon rainbow furniture, tie-dye outfits, cloud beds, unicorns and rainbow props." },
+  { "id": "christmas", "name": "Christmas Pack", "emoji": "🎄", "defaultEnabled": true, "color": "#5fc48a",
+    "description": "Tree, stockings, fireplace, presents, cookies & milk, Santa, elves, reindeer, a snowman and Grumble the green grump." },
+  { "id": "valentine", "name": "Valentine's Day Pack", "emoji": "💝", "defaultEnabled": true, "color": "#ff6f91",
+    "description": "Heart chocolates, love letters, rose bouquets, teddy bears, pink & red outfits and a cupid." },
+  { "id": "easter", "name": "Easter Pack", "emoji": "🐣", "defaultEnabled": true, "color": "#ffd166",
+    "description": "Egg-hunt baskets, painted eggs, spring flowers, bunny ears, picnic treats and the Easter Bunny." },
+  { "id": "seasons", "name": "All-Seasons Pack", "emoji": "🍂", "defaultEnabled": true, "color": "#f4a261",
+    "description": "Spring, summer, autumn and winter décor bundles for every month of the year." }
+]

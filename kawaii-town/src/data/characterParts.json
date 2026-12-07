@@ -1,0 +1,1204 @@
+{
+ "species": [
+  {
+   "id": "human",
+   "name": "Human",
+   "emoji": "🧒",
+   "kind": "human",
+   "defaultSkin": "#f6d2b8",
+   "ears": "none"
+  },
+  {
+   "id": "bunny",
+   "name": "Bunny",
+   "emoji": "🐰",
+   "kind": "animal",
+   "defaultSkin": "#fff7f2",
+   "ears": "long"
+  },
+  {
+   "id": "kitten",
+   "name": "Kitten",
+   "emoji": "🐱",
+   "kind": "animal",
+   "defaultSkin": "#ffffff",
+   "ears": "cat"
+  },
+  {
+   "id": "puppy",
+   "name": "Puppy",
+   "emoji": "🐶",
+   "kind": "animal",
+   "defaultSkin": "#f3d6b0",
+   "ears": "floppy"
+  },
+  {
+   "id": "bear",
+   "name": "Bear",
+   "emoji": "🐻",
+   "kind": "animal",
+   "defaultSkin": "#d9a87e",
+   "ears": "round"
+  },
+  {
+   "id": "frog",
+   "name": "Frog",
+   "emoji": "🐸",
+   "kind": "animal",
+   "defaultSkin": "#a8e6a1",
+   "ears": "frog"
+  },
+  {
+   "id": "penguin",
+   "name": "Penguin",
+   "emoji": "🐧",
+   "kind": "animal",
+   "defaultSkin": "#5d6b8a",
+   "ears": "none"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "emoji": "🦊",
+   "kind": "animal",
+   "defaultSkin": "#ffab76",
+   "ears": "fox"
+  },
+  {
+   "id": "unicorn",
+   "name": "Unicorn",
+   "emoji": "🦄",
+   "kind": "animal",
+   "defaultSkin": "#fff4fb",
+   "ears": "cat"
+  },
+  {
+   "id": "cloudling",
+   "name": "Cloudling",
+   "emoji": "☁️",
+   "kind": "animal",
+   "defaultSkin": "#e9f3ff",
+   "ears": "cloud"
+  },
+  {
+   "id": "mochi",
+   "name": "Mochi Blob",
+   "emoji": "🍡",
+   "kind": "animal",
+   "defaultSkin": "#ffe3ec",
+   "ears": "none"
+  },
+  {
+   "id": "snowman",
+   "name": "Snowman",
+   "emoji": "⛄",
+   "kind": "special",
+   "defaultSkin": "#ffffff",
+   "ears": "none",
+   "pack": "christmas"
+  },
+  {
+   "id": "reindeer",
+   "name": "Reindeer",
+   "emoji": "🦌",
+   "kind": "special",
+   "defaultSkin": "#b07a52",
+   "ears": "antlers",
+   "pack": "christmas"
+  },
+  {
+   "id": "grumble",
+   "name": "Grumble",
+   "emoji": "💚",
+   "kind": "special",
+   "defaultSkin": "#7cc35b",
+   "ears": "grumble",
+   "pack": "christmas"
+  }
+ ],
+ "ages": [
+  {
+   "id": "baby",
+   "name": "Baby",
+   "scale": 0.5
+  },
+  {
+   "id": "toddler",
+   "name": "Toddler",
+   "scale": 0.62
+  },
+  {
+   "id": "kid",
+   "name": "Kid",
+   "scale": 0.78
+  },
+  {
+   "id": "teen",
+   "name": "Teen",
+   "scale": 0.9
+  },
+  {
+   "id": "adult",
+   "name": "Grown-up",
+   "scale": 1
+  }
+ ],
+ "skinTones": [
+  "#ffe3d3",
+  "#f6d2b8",
+  "#eebf9c",
+  "#d9a17a",
+  "#b97a52",
+  "#8d5a3b",
+  "#6b412a",
+  "#4a2c1d"
+ ],
+ "furColors": [
+  "#ffffff",
+  "#fff7f2",
+  "#ffe3ec",
+  "#ffd1dc",
+  "#f3d6b0",
+  "#d9a87e",
+  "#b07a52",
+  "#8a8a9a",
+  "#5d6b8a",
+  "#ffab76",
+  "#a8e6a1",
+  "#c9b6ff",
+  "#bfe6ff",
+  "#ffe9a8",
+  "#3b3b48"
+ ],
+ "patterns": [
+  {
+   "id": "none",
+   "name": "Plain"
+  },
+  {
+   "id": "spots",
+   "name": "Spots"
+  },
+  {
+   "id": "patch",
+   "name": "Eye Patch"
+  },
+  {
+   "id": "stripes",
+   "name": "Stripes"
+  },
+  {
+   "id": "socks",
+   "name": "Socks"
+  },
+  {
+   "id": "belly",
+   "name": "Belly"
+  },
+  {
+   "id": "hearts",
+   "name": "Hearts"
+  }
+ ],
+ "ears": [
+  {
+   "id": "",
+   "name": "Species default"
+  },
+  {
+   "id": "long",
+   "name": "Long Bunny"
+  },
+  {
+   "id": "lop",
+   "name": "Lop Bunny"
+  },
+  {
+   "id": "cat",
+   "name": "Kitty"
+  },
+  {
+   "id": "floppy",
+   "name": "Floppy Pup"
+  },
+  {
+   "id": "round",
+   "name": "Round Bear"
+  },
+  {
+   "id": "fox",
+   "name": "Fox"
+  },
+  {
+   "id": "none",
+   "name": "None"
+  }
+ ],
+ "hairStyles": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "short",
+   "name": "Short"
+  },
+  {
+   "id": "bob",
+   "name": "Bob"
+  },
+  {
+   "id": "long",
+   "name": "Long"
+  },
+  {
+   "id": "pigtails",
+   "name": "Pigtails"
+  },
+  {
+   "id": "buns",
+   "name": "Space Buns"
+  },
+  {
+   "id": "ponytail",
+   "name": "Ponytail"
+  },
+  {
+   "id": "curly",
+   "name": "Curly"
+  },
+  {
+   "id": "puffs",
+   "name": "Afro Puffs"
+  },
+  {
+   "id": "spiky",
+   "name": "Spiky"
+  },
+  {
+   "id": "braids",
+   "name": "Braids"
+  },
+  {
+   "id": "beard",
+   "name": "Santa Beard"
+  }
+ ],
+ "hairColors": [
+  "#2a1d18",
+  "#5b3a29",
+  "#8a5a3b",
+  "#d9a066",
+  "#f7d98a",
+  "#ffffff",
+  "#b9b9c8",
+  "#ff9ecf",
+  "#c4a7ff",
+  "#9ad8ff",
+  "#9df0c0",
+  "#ff6b6b",
+  "#ffb36b"
+ ],
+ "eyes": [
+  {
+   "id": "sparkle",
+   "name": "Sparkly"
+  },
+  {
+   "id": "dot",
+   "name": "Dot"
+  },
+  {
+   "id": "happy",
+   "name": "Happy ^^"
+  },
+  {
+   "id": "big",
+   "name": "Big Anime"
+  },
+  {
+   "id": "wink",
+   "name": "Wink"
+  },
+  {
+   "id": "sleepy",
+   "name": "Sleepy"
+  },
+  {
+   "id": "star",
+   "name": "Star Eyes"
+  }
+ ],
+ "eyeColors": [
+  "#3b2a4a",
+  "#5b3a29",
+  "#2e6db4",
+  "#2f8f5b",
+  "#8a4fff",
+  "#ff5c8a"
+ ],
+ "expressions": [
+  {
+   "id": "smile",
+   "name": "Smile"
+  },
+  {
+   "id": "grin",
+   "name": "Big Grin"
+  },
+  {
+   "id": "cat",
+   "name": "Kitty ω"
+  },
+  {
+   "id": "o",
+   "name": "Surprised"
+  },
+  {
+   "id": "tongue",
+   "name": "Silly"
+  },
+  {
+   "id": "pout",
+   "name": "Pout"
+  },
+  {
+   "id": "smirk",
+   "name": "Smirk"
+  },
+  {
+   "id": "yum",
+   "name": "Yum!"
+  },
+  {
+   "id": "sad",
+   "name": "Sad"
+  }
+ ],
+ "blush": [
+  "",
+  "#ffadc6",
+  "#ff8fb0",
+  "#ffc4a3",
+  "#e8a0ff"
+ ],
+ "lipstick": [
+  "",
+  "#ff4f7b",
+  "#ff8fb0",
+  "#c94fff",
+  "#ff9a62",
+  "#e0314f"
+ ],
+ "eyeshadow": [
+  "",
+  "#b49cff",
+  "#7fd6ff",
+  "#ffd36e",
+  "#ff9ecf",
+  "#9df0c0"
+ ],
+ "stickers": [
+  "",
+  "⭐",
+  "💗",
+  "🌸",
+  "✨",
+  "🎀",
+  "🍓",
+  "💅"
+ ],
+ "outfits": [
+  {
+   "id": "dress",
+   "name": "Bow Dress"
+  },
+  {
+   "id": "tee",
+   "name": "Tee & Shorts"
+  },
+  {
+   "id": "overalls",
+   "name": "Overalls"
+  },
+  {
+   "id": "hoodie",
+   "name": "Hoodie"
+  },
+  {
+   "id": "suit",
+   "name": "Smart Suit"
+  },
+  {
+   "id": "tutu",
+   "name": "Tutu"
+  },
+  {
+   "id": "pajamas",
+   "name": "Pajamas"
+  },
+  {
+   "id": "labcoat",
+   "name": "Lab Coat"
+  },
+  {
+   "id": "tiedye",
+   "name": "Tie-Dye",
+   "pack": "rainbow"
+  },
+  {
+   "id": "santa",
+   "name": "Santa Suit",
+   "pack": "christmas"
+  },
+  {
+   "id": "elf",
+   "name": "Elf Tunic",
+   "pack": "christmas"
+  },
+  {
+   "id": "sweetheart",
+   "name": "Sweetheart Dress",
+   "pack": "valentine"
+  },
+  {
+   "id": "springdress",
+   "name": "Spring Dress",
+   "pack": "easter"
+  },
+  {
+   "id": "swim",
+   "name": "Swimsuit"
+  },
+  {
+   "id": "onesie",
+   "name": "Baby Onesie"
+  },
+  {
+   "id": "none",
+   "name": "Just Fur"
+  }
+ ],
+ "outfitColors": [
+  "#ffb3cf",
+  "#ff5c7a",
+  "#fff1d9",
+  "#ffffff",
+  "#c4a7ff",
+  "#9ad8ff",
+  "#9df0c0",
+  "#ffe08a",
+  "#ffb36b",
+  "#3b3b48",
+  "#e0314f",
+  "#3c9a6b"
+ ],
+ "shoes": [
+  {
+   "id": "maryjane",
+   "name": "Mary Janes"
+  },
+  {
+   "id": "sneakers",
+   "name": "Sneakers"
+  },
+  {
+   "id": "boots",
+   "name": "Boots"
+  },
+  {
+   "id": "slippers",
+   "name": "Bunny Slippers"
+  },
+  {
+   "id": "none",
+   "name": "Barefoot"
+  }
+ ],
+ "bows": [
+  "",
+  "#ff5c7a",
+  "#ff9ecf",
+  "#ffffff",
+  "#c4a7ff",
+  "#9ad8ff",
+  "#ffd166",
+  "#3c9a6b"
+ ],
+ "glasses": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "round",
+   "name": "Round"
+  },
+  {
+   "id": "heart",
+   "name": "Heart"
+  },
+  {
+   "id": "star",
+   "name": "Star"
+  },
+  {
+   "id": "goggles",
+   "name": "Lab Goggles"
+  }
+ ],
+ "hats": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "beanie",
+   "name": "Beanie"
+  },
+  {
+   "id": "crown",
+   "name": "Tiara"
+  },
+  {
+   "id": "party",
+   "name": "Party Hat"
+  },
+  {
+   "id": "flower",
+   "name": "Flower Crown"
+  },
+  {
+   "id": "halo",
+   "name": "Halo"
+  },
+  {
+   "id": "santa",
+   "name": "Santa Hat",
+   "pack": "christmas"
+  },
+  {
+   "id": "elf",
+   "name": "Elf Hat",
+   "pack": "christmas"
+  },
+  {
+   "id": "bunnyears",
+   "name": "Bunny Ears",
+   "pack": "easter"
+  },
+  {
+   "id": "heartband",
+   "name": "Heart Headband",
+   "pack": "valentine"
+  },
+  {
+   "id": "headphones",
+   "name": "Headphones"
+  }
+ ],
+ "backpacks": [
+  "",
+  "#ff9ecf",
+  "#9ad8ff",
+  "#ffd166",
+  "#c4a7ff",
+  "#9df0c0"
+ ],
+ "collars": [
+  "",
+  "#ff5c7a",
+  "#9ad8ff",
+  "#ffd166",
+  "#c4a7ff"
+ ],
+ "wings": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "angel",
+   "name": "Cupid Wings"
+  },
+  {
+   "id": "fairy",
+   "name": "Fairy Wings"
+  },
+  {
+   "id": "rainbow",
+   "name": "Rainbow Wings",
+   "pack": "rainbow"
+  }
+ ],
+ "presets": [
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "cat",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "overalls",
+   "outfitColor": "#9ad8ff",
+   "shoes": "maryjane",
+   "bow": "#ff3355",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_momo",
+   "name": "Momo",
+   "species": "kitten",
+   "age": "kid",
+   "skin": "#ffffff"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "pigtails",
+   "hairColor": "#ff9ecf",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "dress",
+   "outfitColor": "#ffb3cf",
+   "shoes": "maryjane",
+   "bow": "#ff5c7a",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "#ff9ecf",
+   "collar": "",
+   "wings": "none",
+   "id": "p_lulu",
+   "name": "Lulu",
+   "species": "human",
+   "age": "kid",
+   "skin": "#f6d2b8"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "curly",
+   "hairColor": "#2a1d18",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "hoodie",
+   "outfitColor": "#c4a7ff",
+   "shoes": "sneakers",
+   "bow": "",
+   "glasses": "round",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_kai",
+   "name": "Kai",
+   "species": "human",
+   "age": "teen",
+   "skin": "#b97a52"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "long",
+   "hairColor": "#2a1d18",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "#e0314f",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "dress",
+   "outfitColor": "#ff5c7a",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_mama",
+   "name": "Mama Rosa",
+   "species": "human",
+   "age": "adult",
+   "skin": "#d9a17a"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "short",
+   "hairColor": "#2a1d18",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "suit",
+   "outfitColor": "#9ad8ff",
+   "shoes": "sneakers",
+   "bow": "",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_papa",
+   "name": "Papa Jun",
+   "species": "human",
+   "age": "adult",
+   "skin": "#ffe3d3"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "puffs",
+   "hairColor": "#2a1d18",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "onesie",
+   "outfitColor": "#ffe08a",
+   "shoes": "none",
+   "bow": "#ff9ecf",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_bean",
+   "name": "Baby Bean",
+   "species": "human",
+   "age": "baby",
+   "skin": "#8d5a3b"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "overalls",
+   "outfitColor": "#ffe08a",
+   "shoes": "maryjane",
+   "bow": "#ff5c7a",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_pip",
+   "name": "Pip",
+   "species": "bunny",
+   "age": "toddler",
+   "skin": "#fff7f2"
+  },
+  {
+   "pattern": "patch",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "tee",
+   "outfitColor": "#9df0c0",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "#ff5c7a",
+   "wings": "none",
+   "id": "p_coco",
+   "name": "Coco",
+   "species": "puppy",
+   "age": "kid",
+   "skin": "#f3d6b0"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "labcoat",
+   "outfitColor": "#ffffff",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "round",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_hana",
+   "name": "Hana",
+   "species": "bear",
+   "age": "adult",
+   "skin": "#d9a87e"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "grin",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "tee",
+   "outfitColor": "#ffb36b",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_ribbit",
+   "name": "Ribbit",
+   "species": "frog",
+   "age": "kid",
+   "skin": "#a8e6a1"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "none",
+   "outfitColor": "#ffb3cf",
+   "shoes": "maryjane",
+   "bow": "#9ad8ff",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_waddle",
+   "name": "Waddle",
+   "species": "penguin",
+   "age": "toddler",
+   "skin": "#5d6b8a"
+  },
+  {
+   "pattern": "belly",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "tutu",
+   "outfitColor": "#c4a7ff",
+   "shoes": "maryjane",
+   "bow": "#ff5c7a",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_suki",
+   "name": "Suki",
+   "species": "fox",
+   "age": "teen",
+   "skin": "#ffab76"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "long",
+   "hairColor": "#c4a7ff",
+   "highlight": "#9ad8ff",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "tiedye",
+   "outfitColor": "#ffb3cf",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_sparkle",
+   "name": "Sparkle",
+   "species": "unicorn",
+   "age": "kid",
+   "skin": "#fff4fb",
+   "pack": "rainbow"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "beard",
+   "hairColor": "#ffffff",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "santa",
+   "outfitColor": "#e0314f",
+   "shoes": "boots",
+   "bow": "",
+   "glasses": "round",
+   "hat": "santa",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_santa",
+   "name": "Santa",
+   "species": "human",
+   "age": "adult",
+   "skin": "#ffe3d3",
+   "pack": "christmas"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "short",
+   "hairColor": "#f7d98a",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "elf",
+   "outfitColor": "#3c9a6b",
+   "shoes": "boots",
+   "bow": "",
+   "glasses": "none",
+   "hat": "elf",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_elf",
+   "name": "Jingle the Elf",
+   "species": "human",
+   "age": "kid",
+   "skin": "#f6d2b8",
+   "pack": "christmas"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "dot",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "none",
+   "outfitColor": "#ffb3cf",
+   "shoes": "none",
+   "bow": "",
+   "glasses": "none",
+   "hat": "beanie",
+   "backpack": "",
+   "collar": "#e0314f",
+   "wings": "none",
+   "id": "p_snow",
+   "name": "Flurry",
+   "species": "snowman",
+   "age": "kid",
+   "skin": "#ffffff",
+   "pack": "christmas"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "none",
+   "outfitColor": "#ffb3cf",
+   "shoes": "none",
+   "bow": "#e0314f",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_reindeer",
+   "name": "Dasha",
+   "species": "reindeer",
+   "age": "kid",
+   "skin": "#b07a52",
+   "pack": "christmas"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "dot",
+   "eyeColor": "#e8d84a",
+   "expression": "smirk",
+   "blush": "",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "santa",
+   "outfitColor": "#e0314f",
+   "shoes": "none",
+   "bow": "",
+   "glasses": "none",
+   "hat": "santa",
+   "backpack": "",
+   "collar": "",
+   "wings": "none",
+   "id": "p_grumble",
+   "name": "Grumble",
+   "species": "grumble",
+   "age": "adult",
+   "skin": "#7cc35b",
+   "pack": "christmas"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "curly",
+   "hairColor": "#f7d98a",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "sweetheart",
+   "outfitColor": "#ff8fb0",
+   "shoes": "maryjane",
+   "bow": "",
+   "glasses": "none",
+   "hat": "heartband",
+   "backpack": "",
+   "collar": "",
+   "wings": "angel",
+   "id": "p_cupid",
+   "name": "Cupid",
+   "species": "human",
+   "age": "toddler",
+   "skin": "#ffe3d3",
+   "pack": "valentine"
+  },
+  {
+   "pattern": "none",
+   "ears": "",
+   "hair": "none",
+   "hairColor": "#5b3a29",
+   "highlight": "",
+   "eyes": "sparkle",
+   "eyeColor": "#3b2a4a",
+   "expression": "smile",
+   "blush": "#ffadc6",
+   "lipstick": "",
+   "eyeshadow": "",
+   "sticker": "",
+   "outfit": "springdress",
+   "outfitColor": "#ffe08a",
+   "shoes": "maryjane",
+   "bow": "#9df0c0",
+   "glasses": "none",
+   "hat": "none",
+   "backpack": "#c4a7ff",
+   "collar": "",
+   "wings": "none",
+   "id": "p_easterbun",
+   "name": "Easter Bunny",
+   "species": "bunny",
+   "age": "adult",
+   "skin": "#ffffff",
+   "pack": "easter"
+  }
+ ]
+}

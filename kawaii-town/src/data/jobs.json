@@ -1,0 +1,158 @@
+[
+ {
+  "id": "job_mimi",
+  "client": "Mimi Bunny",
+  "clientEmoji": "🐰",
+  "request": "I want a cozy pink bedroom with somewhere to sleep, a lamp and two plushies!",
+  "needs": [
+   {
+    "tag": "bed",
+    "count": 1,
+    "label": "a bed"
+   },
+   {
+    "tag": "light",
+    "count": 1,
+    "label": "a lamp"
+   },
+   {
+    "tag": "plush",
+    "count": 2,
+    "label": "2 plushies"
+   }
+  ],
+  "reward": "🌸"
+ },
+ {
+  "id": "job_otto",
+  "client": "Grandpa Otto",
+  "clientEmoji": "🐻",
+  "request": "Make me a reading lounge: two seats, a bookshelf and a cup of tea.",
+  "needs": [
+   {
+    "tag": "seat",
+    "count": 2,
+    "label": "2 seats"
+   },
+   {
+    "item": "bookshelf",
+    "count": 1,
+    "label": "a bookshelf"
+   },
+   {
+    "tag": "drink",
+    "count": 1,
+    "label": "a drink"
+   }
+  ],
+  "reward": "📚"
+ },
+ {
+  "id": "job_twins",
+  "client": "The Twins",
+  "clientEmoji": "👯",
+  "request": "We are getting a baby sister! We need a crib, a high chair and three baby toys.",
+  "needs": [
+   {
+    "tag": "crib",
+    "count": 1,
+    "label": "a crib"
+   },
+   {
+    "item": "highchair",
+    "count": 1,
+    "label": "a high chair"
+   },
+   {
+    "tag": "baby-toy",
+    "count": 3,
+    "label": "3 baby toys"
+   }
+  ],
+  "reward": "🍼"
+ },
+ {
+  "id": "job_holly",
+  "client": "Holly Elf",
+  "clientEmoji": "🧝",
+  "request": "Christmas party room please: a tree, a fireplace, presents and treats!",
+  "needs": [
+   {
+    "item": "xmas_tree",
+    "count": 1,
+    "label": "a Christmas tree"
+   },
+   {
+    "item": "fireplace",
+    "count": 1,
+    "label": "a fireplace"
+   },
+   {
+    "item": "present_xmas",
+    "count": 2,
+    "label": "2 presents"
+   },
+   {
+    "tag": "food",
+    "count": 3,
+    "label": "3 treats"
+   }
+  ],
+  "wallpaperPack": "christmas",
+  "reward": "🎄"
+ },
+ {
+  "id": "job_pixel",
+  "client": "Pixel Puppy",
+  "clientEmoji": "🐶",
+  "request": "A gamer den with a TV, a laptop, headphones and snacks.",
+  "needs": [
+   {
+    "item": "tv",
+    "count": 1,
+    "label": "a TV"
+   },
+   {
+    "item": "laptop",
+    "count": 1,
+    "label": "a laptop"
+   },
+   {
+    "item": "headphones",
+    "count": 1,
+    "label": "headphones"
+   },
+   {
+    "tag": "food",
+    "count": 2,
+    "label": "2 snacks"
+   }
+  ],
+  "reward": "🎮"
+ },
+ {
+  "id": "job_rose",
+  "client": "Rosie Kitten",
+  "clientEmoji": "😻",
+  "request": "A Valentine tea party: a heart loveseat, roses and chocolates.",
+  "needs": [
+   {
+    "item": "heart_sofa",
+    "count": 1,
+    "label": "a heart loveseat"
+   },
+   {
+    "item": "roses",
+    "count": 1,
+    "label": "roses"
+   },
+   {
+    "item": "heart_choc",
+    "count": 2,
+    "label": "2 chocolates"
+   }
+  ],
+  "wallpaperPack": "valentine",
+  "reward": "💝"
+ }
+]

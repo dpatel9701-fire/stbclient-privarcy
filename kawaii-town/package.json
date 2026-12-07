@@ -1,0 +1,17 @@
+{
+  "name": "kawaii-town",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kawaii Town — an open-ended pastel dollhouse & life-simulation sandbox (Phase 1 vertical slice).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0"
+  }
+}
