@@ -121,3 +121,15 @@ export function openMicroscope() {
   show();
   el.querySelector('.next')!.addEventListener('click', () => { i = (i + 1) % slides.length; show(); sfx.tap(); });
 }
+
+/** In-page yes/no dialog (native confirm() is blocked in sandboxed frames). */
+export function ask(question: string, yes = 'Yes', no = 'Cancel'): Promise<boolean> {
+  return new Promise((resolve) => {
+    const { el, close } = modal(`<h2>${question}</h2><div class="design-actions"><button class="pill no">${no}</button><button class="btn yes">${yes}</button></div>`);
+    let done = false;
+    const finish = (v: boolean) => { if (done) return; done = true; close(); resolve(v); };
+    el.querySelector('.yes')!.addEventListener('click', () => finish(true));
+    el.querySelector('.no')!.addEventListener('click', () => finish(false));
+    el.querySelector('.modal-x')!.addEventListener('click', () => finish(false));
+  });
+}

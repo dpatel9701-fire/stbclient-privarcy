@@ -4,7 +4,7 @@ import { packEnabled, parts } from '../engine/catalog';
 import { store } from '../engine/store';
 import { characterSVG, speciesOf } from '../render/character';
 import { sfx } from '../engine/audio';
-import { toast } from './modals';
+import { ask, toast } from './modals';
 
 type Field = keyof CharacterDef;
 interface Section { label: string; fields: { field: Field; label: string; kind: 'color' | 'chips' | 'emoji'; options: () => (string | Option)[]; when?: (c: CharacterDef) => boolean }[] }
@@ -162,8 +162,8 @@ export function creatorView(editId: string | undefined, onDone: (savedId?: strin
     onDone(c.id);
   });
   el.querySelector('.cancel')!.addEventListener('click', () => onDone());
-  el.querySelector('.del')?.addEventListener('click', () => {
-    if (!confirm(`Say goodbye to ${c.name}?`)) return;
+  el.querySelector('.del')?.addEventListener('click', async () => {
+    if (!(await ask(`Say goodbye to ${c.name}?`, 'Bye-bye 👋'))) return;
     store.deleteCharacter(c.id);
     onDone();
   });

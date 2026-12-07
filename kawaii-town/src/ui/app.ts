@@ -6,7 +6,7 @@ import { sfx } from '../engine/audio';
 import { RoomScene } from '../engine/scene';
 import { locationView, type LocationView } from './location';
 import { creatorView } from './creator';
-import { modal, toast } from './modals';
+import { ask, modal, toast } from './modals';
 import { coop, makeRoomCode } from '../expansion/coop';
 import { MAX_SECONDS, playFilm, Recorder, type Film } from '../expansion/recorder';
 
@@ -94,8 +94,8 @@ export function startApp(root: HTMLElement) {
       store.meta((s) => { s.enabledPacks = input.checked ? [...new Set([...s.enabledPacks, id])] : s.enabledPacks.filter((x) => x !== id); });
       sfx.tap();
     });
-    el.querySelector('.reset')!.addEventListener('click', () => {
-      if (!confirm('Start over with a fresh town? Your decorating and characters will be reset.')) return;
+    el.querySelector('.reset')!.addEventListener('click', async () => {
+      if (!(await ask('Start over with a fresh town? Your decorating and characters will be reset.', 'Start fresh'))) return;
       store.resetAll(); location.reload();
     });
   }
