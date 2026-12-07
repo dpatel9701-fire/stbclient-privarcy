@@ -241,10 +241,10 @@ export function characterSVG(c: CharacterDef, opts: RenderOpts = {}): string {
   return `<svg viewBox="-6 -14 132 186" xmlns="http://www.w3.org/2000/svg" class="char-svg">
     <g transform="${lift}">
     ${wings(c.wings)}
+    ${hairBack(hairStyle, c.hairColor)}
     ${pack}
     ${c.species === 'snowman' ? snowBody : legs + outfit(c, fur) + arms + straps}
     ${collar}
-    ${hairBack(hairStyle, c.hairColor)}
     ${ears(earKind, fur, inner)}
     ${head}
     ${face(c, fur, sleeping, expr)}
