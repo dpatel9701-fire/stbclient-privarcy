@@ -34,3 +34,11 @@ src/ui/         app shell & map, location view (drawer, design, jobs), creator, 
 src/expansion/  recorder.ts (Movie Studio), coop.ts (Join a Friend)
 docs/DESIGN.md  full game design + technical roadmap
 ```
+
+## Screenshots
+| | |
+|---|---|
+| ![World map](docs/screenshots/01-world-map.png) | ![Christmas lounge at night](docs/screenshots/03-christmas-lounge-night-snow.png) |
+| ![Science Lab](docs/screenshots/06-science-lab-mixing.png) | ![Character Studio](docs/screenshots/10-character-studio.png) |
+
+More in [`docs/screenshots/`](docs/screenshots/).
