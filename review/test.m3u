@@ -1,0 +1,10 @@
+#EXTM3U url-tvg="https://dpatel9701-fire.github.io/stbclient-privarcy/review/guide.xml"
+# STB Client review playlist. Films by the Blender Foundation, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/).
+#EXTINF:-1 tvg-id="live.test" group-title="Live Channels",Live Test Channel
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="bunny.test" group-title="Live Channels",Bunny Channel
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="sintel.test" group-title="Open Films",Sintel (2010)
+https://archive.org/download/Sintel/sintel-2048-stereo.mp4
+#EXTINF:-1 tvg-id="bbb.test" group-title="Open Films",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunnyFULLHD60FPS/Big%20Buck%20Bunny%20-%20FULL%20HD%2060FPS.mp4
