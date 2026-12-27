@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STB Client – Getting Started</title>
+<style>
+  :root { --bg:#fff; --fg:#1d1d1f; --muted:#5f5f66; --line:#e3e3e8; --gold:#9a5b00; --soft:#fff7ea; --link:#0a66d0; }
+  @media screen and (prefers-color-scheme: dark) { :root { --bg:#07080b; --fg:#f5f5f7; --muted:#a9a9b0; --line:#2c2c30; --gold:#ffb84d; --soft:#1c1710; --link:#5aa9ff; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  main { max-width:760px; margin:0 auto; padding:40px 18px 64px; }
+  header { display:flex; align-items:center; gap:18px; }
+  header img { width:76px; border-radius:18px; }
+  h1 { font-size:34px; line-height:1.1; letter-spacing:-.6px; margin:0; }
+  h2 { font-size:23px; line-height:1.2; letter-spacing:-.3px; margin:0 0 8px; }
+  p { margin:0 0 10px; }
+  .muted { color:var(--muted); }
+  a { color:var(--link); }
+  .box { background:var(--soft); border:1px solid var(--line); border-radius:16px; padding:16px 20px; margin:22px 0; }
+  .box ul { margin:6px 0 0; padding-left:20px; }
+  .step { display:grid; grid-template-columns:250px 1fr; gap:34px; align-items:center; padding:28px 0; border-top:1px solid var(--line); }
+  .n { color:var(--gold); font-weight:700; font-size:14px; letter-spacing:1.5px; margin-bottom:6px; }
+  .step ol, .step ul { margin:0 0 10px; padding-left:22px; } .step li { margin-bottom:5px; }
+  .shot { position:relative; border-radius:32px; overflow:hidden; background:#000; border:5px solid #26272b; }
+  .shot img { display:block; width:100%; }
+  .shot i { position:absolute; width:16%; aspect-ratio:1; transform:translate(-50%,-50%); border-radius:50%; border:3.5px solid #fff; background:rgba(255,255,255,.2); box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 10px #000; }
+  .wide { grid-template-columns:1fr; gap:18px; } .wide .shot { border-radius:28px; }
+  .tip { color:var(--muted); font-size:15px; }
+  table { width:100%; border-collapse:collapse; font-size:16px; margin:8px 0 0; }
+  th, td { text-align:left; padding:10px 10px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .video { margin:0 0 32px; } .video video { display:block; width:100%; max-width:300px; height:auto; border-radius:24px; margin:14px auto 0; background:#07080b; }
+  .end { border-top:1px solid var(--line); padding-top:28px; }
+  @media (max-width:560px) { .step { grid-template-columns:1fr; gap:18px; } .step .shot { max-width:270px; margin:0 auto; order:2; } .wide .shot { max-width:none; } }
+  @media print {
+    @page { size:A4; margin:12mm 14mm; }
+    body { font-size:15px; } main { max-width:none; padding:0; }
+    .step { grid-template-columns:220px 1fr; padding:12px 0; break-inside:avoid; }
+    .wide { grid-template-columns:1fr; } .wide .shot { max-width:600px; }
+    .video, .web { display:none; }
+    .shot i { box-shadow:none; outline:2px solid #000; }
+    .new { break-before:page; border-top:0; } .box, .end, tr { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon.png" alt="STB Client icon">
+    <div><h1>Getting started with STB Client</h1><p class="muted" style="margin:6px 0 0">For iPhone and iPad · 12 short steps</p></div>
+  </header>
+
+  <div class="box">
+    <strong>Before you start, you need:</strong>
+    <ul>
+      <li>An iPhone or iPad on iOS 18 or later.</li>
+      <li>The app: <a href="https://apps.apple.com/us/app/stb-client/id6840227274">STB Client on the App Store</a>. It’s free to download.</li>
+      <li>The sign-in details or playlist link from your own provider. <strong>STB Client is a player only. It doesn’t include or sell any channels, movies or series</strong>, so add only sources you have the right to use.</li>
+    </ul>
+  </div>
+
+  <div class="video">
+    <h2>Watch the video</h2>
+    <p>Under 2 minutes, with captions and no sound. Or <a href="STB-Client-Getting-Started.pdf">download this guide as a PDF</a>.</p>
+    <video controls playsinline preload="none" poster="img/video-poster.jpg" width="1080" height="1920" aria-label="Video: getting started with STB Client"><source src="STB-Client-Getting-Started.mp4" type="video/mp4"></video>
+  </div>
+
+  <h2>Which account type do I have?</h2>
+  <p>Look at what your provider sent you. You’ll need this in step 4.</p>
+  <table>
+    <tr><th>Your provider gave you</th><th>Choose</th></tr>
+    <tr><td>A server address, a username and a password</td><td><strong>Xtream Codes</strong></td></tr>
+    <tr><td>A portal address, and they asked for a MAC address</td><td><strong>Stalker</strong></td></tr>
+    <tr><td>One long link, often containing “m3u”</td><td><strong>M3U</strong></td></tr>
+  </table>
+  <p class="tip" style="margin:12px 0 28px">In the pictures, a white circle shows where to tap. The channels and movies shown are made-up examples.</p>
+
+  <section class="step new"><div class="shot"><img src="img/01-agree.jpg" alt="Disclaimer screen with the I Understand and Agree button"><i style="left:84%;top:86.7%"></i></div>
+    <div><div class="n">STEP 1</div><h2>Read and agree</h2><p>Open the app and read the short disclaimer. Scroll to the bottom and tap <strong>I Understand and Agree</strong>.</p></div></section>
+
+  <section class="step"><div class="shot"><img src="img/02-trial.jpg" alt="Free trial screen"><i style="left:84%;top:54.2%"></i></div>
+    <div><div class="n">STEP 2</div><h2>Start your free trial</h2><p>Tap <strong>Start 7-Day Free Trial</strong>. Everything works for 7 days.</p><p>Nothing is charged when the trial ends. To keep using the app, you unlock it once ($14.99 in the US; other countries may differ). There’s no subscription.</p><p class="tip">Already bought it? Tap <strong>Restore Purchases</strong>.</p></div></section>
+
+  <section class="step new"><div class="shot"><img src="img/03-add.jpg" alt="Welcome screen with the plus button"><i style="left:90.3%;top:9.6%"></i></div>
+    <div><div class="n">STEP 3</div><h2>Tap + to add your provider</h2><p>The first screen is empty because the app comes with no channels. Tap <strong>+</strong> in the top corner.</p></div></section>
+
+  <section class="step"><div class="shot"><img src="img/04-type.jpg" alt="Choosing the account type"><i style="left:87.5%;top:34.6%"></i><i style="left:84%;top:90.8%"></i></div>
+    <div><div class="n">STEP 4</div><h2>Pick your account type</h2><ol><li>Tap <strong>Xtream Codes</strong>, <strong>Stalker</strong> or <strong>M3U</strong>.</li><li>Tap the <strong>Continue</strong> button.</li></ol><p class="tip">Did your provider send a QR code? Tap the QR button in the top corner and scan it.</p></div></section>
+
+  <section class="step new"><div class="shot"><img src="img/05-details.jpg" alt="Provider details form"><i style="left:87.3%;top:11.5%"></i></div>
+    <div><div class="n">STEP 5</div><h2>Fill in your details, then Save</h2><p>Give it any name you like, and pick a picture if you want one. Then enter:</p><ul><li><strong>Xtream Codes:</strong> server address, username and password.</li><li><strong>Stalker:</strong> portal address and MAC address. Use the MAC your provider registered, or tap <strong>Generate MAC</strong> and send it to them.</li><li><strong>M3U:</strong> the playlist link.</li></ul><p>Tap <strong>Save</strong>.</p><p class="tip">Copy the details from your provider’s message and use <strong>Paste</strong>. One wrong letter will stop it working. You can leave the guide (EPG) box empty.</p></div></section>
+
+  <section class="step"><div class="shot"><img src="img/06-extras.jpg" alt="Make It Look Its Best screen"><i style="left:84%;top:90.7%"></i></div>
+    <div><div class="n">STEP 6 · OPTIONAL</div><h2>Add posters, or skip for now</h2><p>Sharper posters, cast photos, trailers and ratings use free keys that you sign up for yourself. The app shows you how.</p><p>In a hurry? Tap <strong>Maybe Later</strong>. You can come back from <strong>App Settings → Setup Guide</strong>.</p></div></section>
+
+  <section class="step new"><div class="shot"><img src="img/07-open.jpg" alt="Provider card on the first screen"><i style="left:38%;top:69%"></i></div>
+    <div><div class="n">STEP 7</div><h2>Open your provider</h2><p>Your provider now has a card under <strong>Your Playlists</strong>. Tap it to load your channels. A big list can take a little longer the first time.</p></div></section>
+
+  <section class="step"><div class="shot"><img src="img/08-tv.jpg" alt="Live TV categories"><i style="left:50%;top:21.4%"></i></div>
+    <div><div class="n">STEP 8</div><h2>Tap TV, then All</h2><p>On your provider’s Home screen, tap <strong>TV</strong>. Then tap <strong>All</strong> to see every channel, or pick a category such as News or Sports.</p></div></section>
+
+  <section class="step new"><div class="shot"><img src="img/09-channel.jpg" alt="Channel playing above the channel list"><i style="left:60%;top:60%"></i><i style="left:88.8%;top:61.4%"></i></div>
+    <div><div class="n">STEP 9</div><h2>Tap a channel to watch</h2><p>It plays at the top while you keep browsing the list below.</p><p>Tap the <strong>star</strong> next to a channel to keep it in your Favourites on the Home screen.</p></div></section>
+
+  <section class="step wide"><div><div class="n">STEP 10</div><h2>Turn your phone for full screen</h2><p>Turn it sideways to fill the screen and see what’s on <strong>Now</strong>, <strong>Next</strong> and <strong>Later</strong>. Turn it back to return to the list. If it doesn’t turn, switch off Portrait Orientation Lock in Control Center, or tap the arrows on the video.</p></div>
+    <div class="shot"><img src="img/10-full.jpg" alt="Full-screen live channel with Now, Next and Later"></div></section>
+
+  <section class="step new"><div class="shot"><img src="img/11-guide.jpg" alt="TV Guide"></div>
+    <div><div class="n">STEP 11</div><h2>Check the TV Guide</h2><p>Go to <strong>TV → TV Guide</strong>. The gold line is the time now. Swipe sideways to see what’s on later, and tap a programme for details.</p><p>The guide opens on your Favourites, so star a few channels first or pick a category from the menu at the top.</p><p class="tip">Some providers don’t send guide information, so it can be empty.</p></div></section>
+
+  <section class="step"><div class="shot"><img src="img/12-movie.jpg" alt="Movie page with the Watch Now button"><i style="left:63%;top:67.7%"></i></div>
+    <div><div class="n">STEP 12</div><h2>Browse movies and series</h2><p>On your provider’s Home screen, tap <strong>VOD</strong> for movies or <strong>Series</strong> for shows. Pick a title and tap <strong>Watch Now</strong>.</p><p>Stop at any time. The app remembers your place.</p></div></section>
+
+  <section class="end new">
+    <h2>If something doesn’t work</h2>
+    <table>
+      <tr><th>Problem</th><th>Try this</th></tr>
+      <tr><td>No channels appear</td><td>Touch and hold your provider’s card, tap <strong>Edit</strong>, and check every letter of the address, username and password. If they’re right, ask your provider whether your account is active.</td></tr>
+      <tr><td>A channel won’t play</td><td>Wait a few seconds: the app tries another player by itself. If one channel fails and others work, the problem is usually that channel.</td></tr>
+      <tr><td>It keeps stopping</td><td>Check whether someone else is using the same account. Many providers allow only one screen at a time.</td></tr>
+      <tr><td>The app asks you to unlock again</td><td>Tap <strong>Restore Purchases</strong>, using the same Apple Account you bought it with.</td></tr>
+    </table>
+    <div class="box"><strong>More help</strong><br>Tap the gear on the first screen for App Settings, then open the <strong>Help Center</strong>. It works offline.<br>Or email <a href="mailto:support@stbclient.app">support@stbclient.app</a>. Please don’t send passwords, playlist links or MAC addresses.<span class="web"><br><a href="../support.html">Support page</a> · <a href="../">Privacy Policy</a></span></div>
+  </section>
+</main>
+</body>
+</html>
